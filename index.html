@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Latihan TOEFL ITP — Ritter</title>
+  <meta name="description" content="Latihan soal TOEFL ITP: Structure, Written Expression, Listening, Reading, dan kosakata. Soal diacak dan dibuat ulang setiap sesi.">
+  <meta name="theme-color" content="#1f3a8a">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231f3a8a'/%3E%3Ctext x='32' y='42' font-family='Arial' font-weight='700' font-size='28' text-anchor='middle' fill='white'%3ELR%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="wrap topbar-inner">
+      <button class="brand" id="brandBtn" type="button" aria-label="Ke beranda">
+        <span class="logo" aria-hidden="true">LR</span>
+        <span class="brand-text">
+          <strong>Latihan TOEFL ITP</strong>
+          <small>latihanritter</small>
+        </span>
+      </button>
+      <div class="quiz-meta" id="quizMeta" hidden>
+        <span class="timer" id="timer" aria-live="off"></span>
+        <button class="btn ghost small" id="exitBtn" type="button">Keluar</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap" id="app">
+    <!-- BERANDA -->
+    <section id="home" class="screen">
+      <div class="hero">
+        <h1>Soal baru setiap kali latihan</h1>
+        <p>Pilih bagian yang ingin dilatih. Soal diambil acak dari bank soal dan sebagian dibuat otomatis, jadi urutan, pilihan, dan isi soal selalu berubah.</p>
+      </div>
+
+      <div class="modes" id="modes"></div>
+
+      <div class="panel settings">
+        <h2>Pengaturan</h2>
+        <label class="switch"><input type="checkbox" id="setInstant"><span>Tampilkan pembahasan langsung setelah menjawab</span></label>
+        <label class="switch"><input type="checkbox" id="setTimer"><span>Pakai batas waktu</span></label>
+        <label class="row-field">Kecepatan audio Listening
+          <select id="setRate">
+            <option value="0.85">Pelan</option>
+            <option value="1">Normal</option>
+            <option value="1.1">Cepat (seperti tes)</option>
+          </select>
+        </label>
+      </div>
+
+      <div class="panel" id="statsPanel">
+        <h2>Perkembangan kamu</h2>
+        <div id="sectionStats" class="section-stats"></div>
+        <div id="history"></div>
+      </div>
+
+      <p class="bank-info" id="bankInfo">Memuat bank soal…</p>
+    </section>
+
+    <!-- KUIS -->
+    <section id="quiz" class="screen" hidden>
+      <div class="progress"><div class="progress-bar" id="progressBar"></div></div>
+      <div class="q-head">
+        <span id="qCounter"></span>
+        <span class="chip" id="qSection"></span>
+        <span class="chip muted" id="qTopic"></span>
+      </div>
+      <div id="passage" class="passage" hidden></div>
+      <article class="q-card" id="qCard"></article>
+      <div class="feedback" id="feedback" aria-live="polite" hidden></div>
+      <div class="q-actions">
+        <button class="btn ghost" id="prevBtn" type="button">Sebelumnya</button>
+        <button class="btn primary" id="nextBtn" type="button">Lanjut</button>
+      </div>
+      <div class="q-grid" id="qGrid" hidden></div>
+      <div class="submit-row" id="submitRow" hidden>
+        <button class="btn danger" id="submitBtn" type="button">Kumpulkan jawaban</button>
+      </div>
+    </section>
+
+    <!-- HASIL -->
+    <section id="result" class="screen" hidden>
+      <div class="score-card" id="scoreCard"></div>
+      <div class="panel" id="breakdown"></div>
+      <div class="panel" id="weakTopics"></div>
+      <div class="result-actions">
+        <button class="btn primary" id="againBtn" type="button">Latihan lagi (soal baru)</button>
+        <button class="btn ghost" id="homeBtn" type="button">Ke beranda</button>
+      </div>
+      <div class="panel">
+        <div class="review-head">
+          <h2>Pembahasan</h2>
+          <label class="switch compact"><input type="checkbox" id="onlyWrong" checked><span>Hanya yang salah</span></label>
+        </div>
+        <div id="review"></div>
+      </div>
+    </section>
+  </main>
+
+  <div class="modal" id="modal" hidden>
+    <div class="modal-box" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <h3 id="modalTitle"></h3>
+      <p id="modalText"></p>
+      <div class="modal-actions">
+        <button class="btn ghost" id="modalCancel" type="button">Batal</button>
+        <button class="btn primary" id="modalOk" type="button">Ya</button>
+      </div>
+    </div>
+  </div>
+
+  <footer class="wrap footer">
+    Dibuat untuk latihan pribadi. Tekan tombol 1–4 atau A–D untuk memilih jawaban, Enter untuk lanjut.
+  </footer>
+
+  <script src="js/generators.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
