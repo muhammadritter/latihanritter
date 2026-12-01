@@ -1,0 +1,4028 @@
+{
+ "meta": {
+  "version": 1,
+  "updated": "2026-12-01",
+  "note": "Bank soal Latihan TOEFL ITP Ritter. Tambahkan soal baru di sini; situs memuat ulang otomatis."
+ },
+ "structure": [
+  {
+   "id": "st-001",
+   "topic": "Penghubung",
+   "prompt": "____ the contract was signed, both parties held a press conference.",
+   "options": [
+    "After",
+    "During",
+    "Despite",
+    "Because of"
+   ],
+   "answer": 0,
+   "explain": "Setelah titik kosong ada S + V (the contract was signed) → perlu konjungsi: <b>After</b>. During, despite, because of hanya + kata benda. (2.5)"
+  },
+  {
+   "id": "st-002",
+   "topic": "Pasif",
+   "prompt": "The documents ____ by the notary yesterday afternoon.",
+   "options": [
+    "were signed",
+    "signed",
+    "were signing",
+    "have signed"
+   ],
+   "answer": 0,
+   "explain": "Dokumen dikenai tindakan + <b>yesterday</b> → pasif past: <b>were + V3</b>. Opsi 'signed' membuat kalimat tanpa kata kerja utama."
+  },
+  {
+   "id": "st-003",
+   "topic": "Conditional",
+   "prompt": "If the shipment had arrived on time, the company ____ the penalty.",
+   "options": [
+    "would have avoided",
+    "will avoid",
+    "would avoid",
+    "avoided"
+   ],
+   "answer": 0,
+   "explain": "If + had + V3 → <b>would have + V3</b> (conditional tipe 3). (2.6)"
+  },
+  {
+   "id": "st-004",
+   "topic": "Subjunctive",
+   "prompt": "The board recommended that the director ____ the report before Friday.",
+   "options": [
+    "submit",
+    "submits",
+    "to submit",
+    "submitted"
+   ],
+   "answer": 0,
+   "explain": "<b>recommend that + S + V1</b> tanpa -s. (2.7)"
+  },
+  {
+   "id": "st-005",
+   "topic": "Inversi",
+   "prompt": "Not only ____ the deadline, but he also ignored the client's instructions.",
+   "options": [
+    "did he miss",
+    "he missed",
+    "he did miss",
+    "missed he"
+   ],
+   "answer": 0,
+   "explain": "<b>Not only</b> di awal kalimat → inversi: did + S + V1. (2.12)"
+  },
+  {
+   "id": "st-006",
+   "topic": "Relative clause",
+   "prompt": "Coal, ____ Indonesia exports in large quantities, is still a major energy source.",
+   "options": [
+    "which",
+    "that",
+    "what",
+    "who"
+   ],
+   "answer": 0,
+   "explain": "Setelah koma tidak boleh <b>that</b>; benda → <b>which</b>. (2.3)"
+  },
+  {
+   "id": "st-007",
+   "topic": "Participle",
+   "prompt": "____ in 1945, the constitution has been amended four times.",
+   "options": [
+    "Drafted",
+    "Drafting",
+    "It was drafted",
+    "Having drafted"
+   ],
+   "answer": 0,
+   "explain": "Konstitusi <i>dirancang</i> (pasif) → participle <b>V3</b>. 'It was drafted' membuat dua klausa tanpa penghubung. (2.13)"
+  },
+  {
+   "id": "st-008",
+   "topic": "Subject-verb agreement",
+   "prompt": "The number of foreign investors in the region ____ steadily since 2020.",
+   "options": [
+    "has grown",
+    "have grown",
+    "grow",
+    "are growing"
+   ],
+   "answer": 0,
+   "explain": "<b>The number of</b> → tunggal; <b>since 2020</b> → present perfect: has grown. (2.2)"
+  },
+  {
+   "id": "st-009",
+   "topic": "Subject-verb agreement",
+   "prompt": "Neither the lawyers nor the manager ____ aware of the new regulation.",
+   "options": [
+    "was",
+    "were",
+    "are",
+    "have been"
+   ],
+   "answer": 0,
+   "explain": "<b>Neither … nor</b> → ikuti subjek terdekat (the manager, tunggal) → was. (2.2)"
+  },
+  {
+   "id": "st-010",
+   "topic": "Perbandingan",
+   "prompt": "The more carefully you read the clauses, ____.",
+   "options": [
+    "the fewer mistakes you will make",
+    "you will make fewer mistakes",
+    "fewer mistakes you make",
+    "the mistakes are fewer"
+   ],
+   "answer": 0,
+   "explain": "Double comparative: <b>The + comparative …, the + comparative …</b>. (2.10)"
+  },
+  {
+   "id": "st-011",
+   "topic": "Gerund / infinitive",
+   "prompt": "The auditors suggested ____ the financial statements again.",
+   "options": [
+    "checking",
+    "to check",
+    "check",
+    "checked"
+   ],
+   "answer": 0,
+   "explain": "<b>suggest + V-ing</b>. (2.9)"
+  },
+  {
+   "id": "st-012",
+   "topic": "Penghubung",
+   "prompt": "____ the heavy rain, the offshore operation continued as planned.",
+   "options": [
+    "Despite",
+    "Although",
+    "Even though",
+    "Because"
+   ],
+   "answer": 0,
+   "explain": "Hanya frasa benda (the heavy rain) → <b>Despite</b>. (2.5)"
+  },
+  {
+   "id": "st-013",
+   "topic": "So / such",
+   "prompt": "The oil price was ____ that many companies postponed their projects.",
+   "options": [
+    "so low",
+    "such low",
+    "too low",
+    "very low"
+   ],
+   "answer": 0,
+   "explain": "<b>so + adj + that</b>. Such butuh kata benda; too dan very tidak berpasangan dengan that. (2.5)"
+  },
+  {
+   "id": "st-014",
+   "topic": "Appositive",
+   "prompt": "Mount Bromo, ____, attracts thousands of tourists every year.",
+   "options": [
+    "an active volcano in East Java",
+    "is an active volcano in East Java",
+    "which an active volcano",
+    "it is an active volcano"
+   ],
+   "answer": 0,
+   "explain": "Kata kerja utama sudah ada (attracts) → di antara koma perlu <b>appositive</b> (frasa benda). (2.1)"
+  },
+  {
+   "id": "st-015",
+   "topic": "Noun clause",
+   "prompt": "____ the merger will be approved depends on the regulator's decision.",
+   "options": [
+    "Whether",
+    "That if",
+    "If",
+    "What"
+   ],
+   "answer": 0,
+   "explain": "Noun clause sebagai subjek → <b>Whether</b>. If tidak dipakai di posisi subjek. (2.4)"
+  },
+  {
+   "id": "st-016",
+   "topic": "Inversi",
+   "prompt": "So complex ____ that it took the court a year to decide.",
+   "options": [
+    "was the case",
+    "the case was",
+    "the case",
+    "being the case"
+   ],
+   "answer": 0,
+   "explain": "<b>So + adj + be + S + that</b> (inversi). (2.12)"
+  },
+  {
+   "id": "st-017",
+   "topic": "Inversi",
+   "prompt": "Only after the audit ____ the error.",
+   "options": [
+    "did they discover",
+    "they discovered",
+    "they did discover",
+    "discovered they"
+   ],
+   "answer": 0,
+   "explain": "<b>Only after …</b> di awal kalimat → inversi: did + S + V1. (2.12)"
+  },
+  {
+   "id": "st-018",
+   "topic": "Inversi",
+   "prompt": "No sooner had the meeting started ____ the power went out.",
+   "options": [
+    "than",
+    "when",
+    "then",
+    "that"
+   ],
+   "answer": 0,
+   "explain": "Pasangan tetap: <b>No sooner … than</b>. (2.12)"
+  },
+  {
+   "id": "st-019",
+   "topic": "Noun clause",
+   "prompt": "____ is still unclear.",
+   "options": [
+    "What caused the delay",
+    "What did the delay cause",
+    "Caused the delay",
+    "Why did the delay happen"
+   ],
+   "answer": 0,
+   "explain": "Noun clause sebagai subjek memakai urutan pernyataan: <b>What + V</b>, bukan urutan pertanyaan. (2.4)"
+  },
+  {
+   "id": "st-020",
+   "topic": "Causative",
+   "prompt": "The manager had his assistant ____ the documents to the client.",
+   "options": [
+    "deliver",
+    "delivered",
+    "to deliver",
+    "delivers"
+   ],
+   "answer": 0,
+   "explain": "<b>have + orang + V1</b>. (2.8)"
+  },
+  {
+   "id": "st-021",
+   "topic": "Causative",
+   "prompt": "She got her car ____ at the garage near her office.",
+   "options": [
+    "repaired",
+    "repair",
+    "to repair",
+    "repairing"
+   ],
+   "answer": 0,
+   "explain": "<b>get + benda + V3</b> (dikerjakan orang lain). (2.8)"
+  },
+  {
+   "id": "st-022",
+   "topic": "Reduced relative clause",
+   "prompt": "The report ____ by the auditor contains several errors.",
+   "options": [
+    "prepared",
+    "preparing",
+    "was prepared",
+    "prepares"
+   ],
+   "answer": 0,
+   "explain": "Reduced relative clause pasif: the report (which was) <b>prepared</b>. Kata kerja utama = contains. (2.3)"
+  },
+  {
+   "id": "st-023",
+   "topic": "Reduced relative clause",
+   "prompt": "The man ____ next to the director is our new legal counsel.",
+   "options": [
+    "standing",
+    "stands",
+    "is standing",
+    "stood"
+   ],
+   "answer": 0,
+   "explain": "Reduced relative clause aktif: the man (who is) <b>standing</b>. Kata kerja utama = is. (2.3)"
+  },
+  {
+   "id": "st-024",
+   "topic": "Perbandingan",
+   "prompt": "The quality of these products is better than ____ of our competitors.",
+   "options": [
+    "that",
+    "those",
+    "it",
+    "them"
+   ],
+   "answer": 0,
+   "explain": "Yang dibandingkan adalah <i>quality</i> (tunggal) → <b>that of</b>. (2.10)"
+  },
+  {
+   "id": "st-025",
+   "topic": "Perbandingan",
+   "prompt": "Indonesia has more islands ____ any other country in Southeast Asia.",
+   "options": [
+    "than",
+    "as",
+    "then",
+    "from"
+   ],
+   "answer": 0,
+   "explain": "<b>more … than</b>. (2.10)"
+  },
+  {
+   "id": "st-026",
+   "topic": "Perbandingan",
+   "prompt": "The new policy is ____ the old one.",
+   "options": [
+    "as effective as",
+    "as effective than",
+    "effective as",
+    "more effective as"
+   ],
+   "answer": 0,
+   "explain": "Perbandingan setara: <b>as + adj + as</b>. (2.10)"
+  },
+  {
+   "id": "st-027",
+   "topic": "Cleft sentence",
+   "prompt": "It was in 1998 ____ the reform movement began.",
+   "options": [
+    "that",
+    "which",
+    "what",
+    "who"
+   ],
+   "answer": 0,
+   "explain": "Kalimat penegasan: <b>It was + keterangan + that + klausa</b>."
+  },
+  {
+   "id": "st-028",
+   "topic": "There + be",
+   "prompt": "There ____ many reasons why the project failed.",
+   "options": [
+    "were",
+    "was",
+    "has",
+    "it was"
+   ],
+   "answer": 0,
+   "explain": "<b>There + be</b> mengikuti kata benda sesudahnya (many reasons, jamak). (2.2)"
+  },
+  {
+   "id": "st-029",
+   "topic": "Pasif",
+   "prompt": "The documents must ____ before the deadline.",
+   "options": [
+    "be submitted",
+    "submitted",
+    "be submit",
+    "submitting"
+   ],
+   "answer": 0,
+   "explain": "Modal pasif: <b>modal + be + V3</b>. (Bagian 1)"
+  },
+  {
+   "id": "st-030",
+   "topic": "Modal perfect",
+   "prompt": "You ____ the contract more carefully before signing it; now we have a problem.",
+   "options": [
+    "should have read",
+    "should read",
+    "must read",
+    "should has read"
+   ],
+   "answer": 0,
+   "explain": "Penyesalan tentang masa lalu → <b>should have + V3</b>. (2.15)"
+  },
+  {
+   "id": "st-031",
+   "topic": "Preposisi",
+   "prompt": "The committee members could not agree ____ the final terms.",
+   "options": [
+    "on",
+    "in",
+    "at",
+    "for"
+   ],
+   "answer": 0,
+   "explain": "<b>agree on</b> + hal yang disepakati. (6.4)"
+  },
+  {
+   "id": "st-032",
+   "topic": "Participle",
+   "prompt": "____ the most widely spoken language in Indonesia, Indonesian is also the official language.",
+   "options": [
+    "Being",
+    "It is",
+    "Is",
+    "To be"
+   ],
+   "answer": 0,
+   "explain": "Frasa participle di awal kalimat: <b>Being</b> + pelengkap; subjeknya (Indonesian) ada setelah koma. (2.13)"
+  },
+  {
+   "id": "st-033",
+   "topic": "Participle",
+   "prompt": "Having finished the report, ____.",
+   "options": [
+    "the manager sent it to the client",
+    "the report was sent to the client",
+    "it was sent by the manager",
+    "sending it to the client"
+   ],
+   "answer": 0,
+   "explain": "Subjek setelah koma harus <b>pelaku</b> frasa 'Having finished' → the manager. (2.13)"
+  },
+  {
+   "id": "st-034",
+   "topic": "Subject-verb agreement",
+   "prompt": "The CEO, together with her two deputies, ____ to attend the hearing.",
+   "options": [
+    "is expected",
+    "are expected",
+    "expect",
+    "expecting"
+   ],
+   "answer": 0,
+   "explain": "Frasa <b>together with …</b> diabaikan; subjek The CEO tunggal → is expected. (2.2)"
+  },
+  {
+   "id": "st-035",
+   "topic": "Subject-verb agreement",
+   "prompt": "Most of the furniture in the office ____ imported from Jepara.",
+   "options": [
+    "was",
+    "were",
+    "have been",
+    "are"
+   ],
+   "answer": 0,
+   "explain": "<b>Furniture</b> tak terhitung → kata kerja tunggal. (2.2)"
+  },
+  {
+   "id": "st-036",
+   "topic": "Perbandingan",
+   "prompt": "The higher the interest rate, ____ people borrow.",
+   "options": [
+    "the fewer",
+    "fewer",
+    "the few",
+    "the fewest"
+   ],
+   "answer": 0,
+   "explain": "Double comparative: <b>The higher …, the fewer …</b>. (2.10)"
+  },
+  {
+   "id": "st-037",
+   "topic": "Inversi",
+   "prompt": "Rarely ____ such a large settlement in a labor case.",
+   "options": [
+    "does a court award",
+    "a court awards",
+    "a court does award",
+    "awards a court"
+   ],
+   "answer": 0,
+   "explain": "<b>Rarely</b> di awal kalimat → inversi: does + S + V1. (2.12)"
+  },
+  {
+   "id": "st-038",
+   "topic": "So / such",
+   "prompt": "The seminar was ____ interesting that nobody left early.",
+   "options": [
+    "so",
+    "such",
+    "too",
+    "very"
+   ],
+   "answer": 0,
+   "explain": "<b>so + adj + that</b>. (2.5)"
+  },
+  {
+   "id": "st-039",
+   "topic": "So / such",
+   "prompt": "It was ____ difficult case that the firm hired two extra lawyers.",
+   "options": [
+    "such a",
+    "so a",
+    "so",
+    "such"
+   ],
+   "answer": 0,
+   "explain": "<b>such + a + adj + noun + that</b>. (2.5)"
+  },
+  {
+   "id": "st-040",
+   "topic": "Gerund / infinitive",
+   "prompt": "The legal team is looking forward to ____ the new partners.",
+   "options": [
+    "meeting",
+    "meet",
+    "be meeting",
+    "met"
+   ],
+   "answer": 0,
+   "explain": "<b>look forward to</b> → to di sini preposisi → + V-ing. (2.9)"
+  }
+ ],
+ "written": [
+  {
+   "id": "we-001",
+   "topic": "Subject-verb agreement",
+   "text": "The list [of] approved vendors [that] the procurement team prepared [was] sent to the [directors] yesterday.",
+   "errors": [
+    {
+     "p": 2,
+     "w": "were",
+     "why": "Subjek inti <b>The list</b> tunggal → <b>was</b>. Abaikan frasa 'of approved vendors'. (2.2)"
+    }
+   ]
+  },
+  {
+   "id": "we-002",
+   "topic": "Bentuk kata kerja",
+   "text": "Since she joined the firm [in] 2021, she [has] [written] more than fifty [legal] opinions.",
+   "errors": [
+    {
+     "p": 2,
+     "w": "wrote",
+     "why": "has + <b>V3</b> → has <b>written</b>. (Bagian 1)"
+    },
+    {
+     "p": 0,
+     "w": "on",
+     "why": "Tahun memakai preposisi <b>in</b>: in 2021."
+    },
+    {
+     "p": 3,
+     "w": "legally",
+     "why": "Sebelum kata benda (opinions) perlu kata sifat: <b>legal</b>."
+    }
+   ]
+  },
+  {
+   "id": "we-003",
+   "topic": "Bentuk kata",
+   "text": "All companies [are] required [to report] their [emissions] [accurately].",
+   "errors": [
+    {
+     "p": 3,
+     "w": "accurate",
+     "why": "Menerangkan kata kerja <i>report</i> → kata keterangan: <b>accurately</b>."
+    },
+    {
+     "p": 1,
+     "w": "reporting",
+     "why": "be required + <b>to + V1</b>: required <b>to report</b>."
+    },
+    {
+     "p": 0,
+     "w": "is",
+     "why": "Subjek <i>All companies</i> jamak → <b>are</b>. (2.2)"
+    }
+   ]
+  },
+  {
+   "id": "we-004",
+   "topic": "Tunggal / jamak",
+   "text": "One [of] the most important [factors] in a joint venture [is] mutual [trust].",
+   "errors": [
+    {
+     "p": 1,
+     "w": "factor",
+     "why": "<b>One of the</b> + kata benda jamak → <b>factors</b>."
+    },
+    {
+     "p": 2,
+     "w": "are",
+     "why": "Subjek inti <b>One</b> tunggal → <b>is</b>. (2.2)"
+    }
+   ]
+  },
+  {
+   "id": "we-005",
+   "topic": "Pronoun",
+   "text": "The director [gave] the final draft [to] [both] Rina and [me].",
+   "errors": [
+    {
+     "p": 3,
+     "w": "I",
+     "why": "Setelah preposisi <i>to</i> dipakai bentuk objek: <b>me</b>."
+    },
+    {
+     "p": 0,
+     "w": "given",
+     "why": "Kalimat butuh kata kerja lampau, bukan V3 tanpa have: <b>gave</b>."
+    }
+   ]
+  },
+  {
+   "id": "we-006",
+   "topic": "Parallel structure",
+   "text": "The training covers [negotiating] contracts, [drafting] agreements, [and] [resolving] disputes.",
+   "errors": [
+    {
+     "p": 3,
+     "w": "to resolve",
+     "why": "Unsur yang dihubungkan <i>and</i> harus sebentuk (V-ing): <b>resolving</b>. (2.11)"
+    },
+    {
+     "p": 1,
+     "w": "to draft",
+     "why": "Sejajarkan dengan negotiating dan resolving: <b>drafting</b>. (2.11)"
+    },
+    {
+     "p": 0,
+     "w": "negotiate",
+     "why": "Setelah <i>covers</i> dan sejajar dengan bentuk V-ing lainnya: <b>negotiating</b>. (2.11)"
+    }
+   ]
+  },
+  {
+   "id": "we-007",
+   "topic": "Perbandingan",
+   "text": "Crude oil from this field is [better] in quality [than] the oil [produced] in the [neighboring] block.",
+   "errors": [
+    {
+     "p": 0,
+     "w": "more better",
+     "why": "Penanda perbandingan ganda; cukup <b>better</b>. (2.10)"
+    },
+    {
+     "p": 1,
+     "w": "then",
+     "why": "Perbandingan memakai <b>than</b>, bukan then (kemudian)."
+    },
+    {
+     "p": 2,
+     "w": "producing",
+     "why": "Minyak <i>dihasilkan</i> (pasif) → <b>produced</b>. (2.3)"
+    }
+   ]
+  },
+  {
+   "id": "we-008",
+   "topic": "Preposisi",
+   "text": "The success of the project [depends] [on] the cooperation of all [parties] [involved].",
+   "errors": [
+    {
+     "p": 1,
+     "w": "of",
+     "why": "Kolokasi yang benar: <b>depend on</b>. (6.4)"
+    },
+    {
+     "p": 0,
+     "w": "depend",
+     "why": "Subjek <i>The success</i> tunggal → <b>depends</b>. (2.2)"
+    },
+    {
+     "p": 2,
+     "w": "party",
+     "why": "<b>all</b> + kata benda terhitung jamak → <b>parties</b>."
+    }
+   ]
+  },
+  {
+   "id": "we-009",
+   "topic": "Artikel",
+   "text": "[An] honest witness [is] essential [for] a [fair] trial.",
+   "errors": [
+    {
+     "p": 0,
+     "w": "A",
+     "why": "<i>honest</i> berbunyi vokal (h tidak dibaca) → <b>An</b>."
+    },
+    {
+     "p": 1,
+     "w": "are",
+     "why": "Subjek <i>An honest witness</i> tunggal → <b>is</b>."
+    },
+    {
+     "p": 3,
+     "w": "fairly",
+     "why": "Sebelum kata benda (trial) perlu kata sifat: <b>fair</b>."
+    }
+   ]
+  },
+  {
+   "id": "we-010",
+   "topic": "Redundansi",
+   "text": "The two companies [have] [agreed] to [cooperate] [on] the new terminal.",
+   "errors": [
+    {
+     "p": 3,
+     "w": "together on",
+     "why": "<i>Cooperate</i> sudah bermakna 'bekerja sama'; <b>together</b> berlebihan (redundansi)."
+    },
+    {
+     "p": 1,
+     "w": "agree",
+     "why": "have + <b>V3</b> → have <b>agreed</b>."
+    },
+    {
+     "p": 0,
+     "w": "has",
+     "why": "Subjek <i>The two companies</i> jamak → <b>have</b>."
+    }
+   ]
+  },
+  {
+   "id": "we-011",
+   "topic": "Kata yang sering tertukar",
+   "text": "After the government [increased] fuel prices, the cost of [transportation] [rose] [sharply].",
+   "errors": [
+    {
+     "p": 2,
+     "w": "raised",
+     "why": "<b>rise</b> (naik) tidak butuh objek → <b>rose</b>; raise (menaikkan) butuh objek. (6.5)"
+    },
+    {
+     "p": 3,
+     "w": "sharp",
+     "why": "Menerangkan kata kerja <i>rose</i> → kata keterangan: <b>sharply</b>."
+    },
+    {
+     "p": 0,
+     "w": "increasing",
+     "why": "Klausa setelah <i>After</i> butuh kata kerja lampau: <b>increased</b>."
+    }
+   ]
+  },
+  {
+   "id": "we-012",
+   "topic": "Kuantitas",
+   "text": "The company received [too] [many] [applications] for the [legal] officer position.",
+   "errors": [
+    {
+     "p": 1,
+     "w": "much",
+     "why": "<i>applications</i> terhitung → <b>many</b>. (2.14)"
+    },
+    {
+     "p": 2,
+     "w": "application",
+     "why": "<b>many</b> + kata benda jamak → <b>applications</b>."
+    }
+   ]
+  },
+  {
+   "id": "we-013",
+   "topic": "Participle -ing / -ed",
+   "text": "Many participants found the [boring] lecture [difficult] [to] [follow].",
+   "errors": [
+    {
+     "p": 0,
+     "w": "bored",
+     "why": "Kuliah itu <i>menyebabkan</i> bosan → <b>boring</b>; bored = yang merasa bosan."
+    },
+    {
+     "p": 3,
+     "w": "following",
+     "why": "<b>to + V1</b>: difficult to <b>follow</b>."
+    },
+    {
+     "p": 1,
+     "w": "difficulty",
+     "why": "Pola <i>find + objek + kata sifat</i> → <b>difficult</b>, bukan kata benda."
+    }
+   ]
+  },
+  {
+   "id": "we-014",
+   "topic": "Gerund / infinitive",
+   "text": "The committee [avoided] [discussing] the issue [because] it was [sensitive].",
+   "errors": [
+    {
+     "p": 1,
+     "w": "to discuss",
+     "why": "<b>avoid + V-ing</b> → avoided <b>discussing</b>. (2.9)"
+    },
+    {
+     "p": 2,
+     "w": "because of",
+     "why": "Setelahnya ada klausa (it was sensitive) → <b>because</b>, bukan because of. (2.5)"
+    },
+    {
+     "p": 3,
+     "w": "sensitively",
+     "why": "Setelah <i>was</i> dibutuhkan kata sifat: <b>sensitive</b>."
+    }
+   ]
+  },
+  {
+   "id": "we-015",
+   "topic": "Negatif ganda",
+   "text": "The [tenants] [of] this building [hardly ever] [complain] about the facilities.",
+   "errors": [
+    {
+     "p": 2,
+     "w": "hardly never",
+     "why": "<i>hardly</i> sudah bermakna negatif → <b>hardly ever</b>."
+    }
+   ]
+  },
+  {
+   "id": "we-016",
+   "topic": "Reduced relative clause",
+   "text": "The number of tourists [visiting] Borobudur [has] increased [significantly] [since] last year.",
+   "errors": [
+    {
+     "p": 1,
+     "w": "have",
+     "why": "<b>The number of</b> → kata kerja tunggal: <b>has</b>. (2.2)"
+    },
+    {
+     "p": 2,
+     "w": "significant",
+     "why": "Menerangkan kata kerja <i>increased</i> → <b>significantly</b>."
+    },
+    {
+     "p": 0,
+     "w": "visited",
+     "why": "Reduced relative clause aktif (tourists who visit) → <b>visiting</b>. (2.3)"
+    }
+   ]
+  },
+  {
+   "id": "we-017",
+   "topic": "Subject-verb agreement",
+   "text": "Each of the [participants] [receives] a certificate [after] [completing] the course.",
+   "errors": [
+    {
+     "p": 1,
+     "w": "receive",
+     "why": "<b>Each of the</b> + jamak → kata kerja tunggal: <b>receives</b>. (2.2)"
+    },
+    {
+     "p": 0,
+     "w": "participant",
+     "why": "<b>Each of the</b> + kata benda <b>jamak</b>: participants."
+    },
+    {
+     "p": 3,
+     "w": "complete",
+     "why": "Preposisi <i>after</i> + <b>V-ing</b>: after <b>completing</b>."
+    }
+   ]
+  },
+  {
+   "id": "we-018",
+   "topic": "Bentuk kata",
+   "text": "The new [regulation] requires every vessel to carry a [valid] safety certificate [at] [all] times.",
+   "errors": [
+    {
+     "p": 1,
+     "w": "validly",
+     "why": "Sebelum kata benda (safety certificate) perlu kata sifat: <b>valid</b>."
+    },
+    {
+     "p": 0,
+     "w": "regulations",
+     "why": "Kata kerja <i>requires</i> (tidak bergaris) tunggal → subjek <b>regulation</b>."
+    },
+    {
+     "p": 2,
+     "w": "in",
+     "why": "Ungkapan tetap: <b>at all times</b>."
+    }
+   ]
+  },
+  {
+   "id": "we-019",
+   "topic": "Gerund setelah preposisi",
+   "text": "Mangroves [protect] coastlines [by] [reducing] the force [of] waves.",
+   "errors": [
+    {
+     "p": 0,
+     "w": "protects",
+     "why": "Subjek <i>Mangroves</i> jamak → <b>protect</b>. (2.2)"
+    },
+    {
+     "p": 2,
+     "w": "reduce",
+     "why": "Preposisi <i>by</i> + <b>V-ing</b>: by <b>reducing</b>."
+    }
+   ]
+  },
+  {
+   "id": "we-020",
+   "topic": "Relative pronoun",
+   "text": "Ms. Lestari, [whose] office is next to mine, [has] worked here [for] ten [years].",
+   "errors": [
+    {
+     "p": 0,
+     "w": "who",
+     "why": "Kepemilikan (office milik Ms. Lestari) → <b>whose</b>. (2.3)"
+    },
+    {
+     "p": 2,
+     "w": "since",
+     "why": "Durasi (ten years) memakai <b>for</b>; since + titik waktu."
+    },
+    {
+     "p": 3,
+     "w": "year",
+     "why": "<i>ten</i> + kata benda jamak → <b>years</b>."
+    }
+   ]
+  },
+  {
+   "id": "we-021",
+   "topic": "Participle -ing / -ed",
+   "text": "The auditors [were] [surprised] by the [unexpected] [results].",
+   "errors": [
+    {
+     "p": 1,
+     "w": "surprising",
+     "why": "Para auditor <i>merasa</i> terkejut (dikenai) → <b>surprised</b>."
+    },
+    {
+     "p": 2,
+     "w": "unexpectedly",
+     "why": "Sebelum kata benda (results) perlu kata sifat: <b>unexpected</b>."
+    }
+   ]
+  },
+  {
+   "id": "we-022",
+   "topic": "Penghubung",
+   "text": "[Despite] the heavy rain, the [workers] continued [repairing] the [pipeline].",
+   "errors": [
+    {
+     "p": 0,
+     "w": "Although",
+     "why": "Setelahnya hanya frasa benda (the heavy rain) → <b>Despite</b>. (2.5)"
+    },
+    {
+     "p": 2,
+     "w": "repair",
+     "why": "<b>continue + V-ing</b> atau to + V1; bentuk V1 saja salah → <b>repairing</b>."
+    }
+   ]
+  },
+  {
+   "id": "we-023",
+   "topic": "Modal perfect",
+   "text": "The contract [should] [have been] [signed] [before] the shipment left the port.",
+   "errors": [
+    {
+     "p": 1,
+     "w": "has been",
+     "why": "Setelah modal (should) selalu bentuk dasar: should <b>have been</b>. (2.15)"
+    },
+    {
+     "p": 2,
+     "w": "sign",
+     "why": "Pasif: have been + <b>V3</b> → <b>signed</b>."
+    }
+   ]
+  },
+  {
+   "id": "we-024",
+   "topic": "Pasangan kata",
+   "text": "Not only [is] the new system faster, [but] it is [also] [much] more reliable.",
+   "errors": [
+    {
+     "p": 1,
+     "w": "and",
+     "why": "Pasangan tetap: <b>not only … but also</b>. (2.11)"
+    },
+    {
+     "p": 3,
+     "w": "very",
+     "why": "Untuk menguatkan comparative dipakai <b>much</b>, bukan very: much more reliable."
+    }
+   ]
+  },
+  {
+   "id": "we-025",
+   "topic": "Participle",
+   "text": "[Having] [reviewed] the draft, the lawyer [sent] her comments [to] the client.",
+   "errors": [
+    {
+     "p": 1,
+     "w": "review",
+     "why": "<b>Having + V3</b> → Having <b>reviewed</b>. (2.13)"
+    },
+    {
+     "p": 2,
+     "w": "sending",
+     "why": "Kalimat butuh kata kerja utama: the lawyer <b>sent</b>."
+    }
+   ]
+  },
+  {
+   "id": "we-026",
+   "topic": "Tunggal / jamak",
+   "text": "Indonesia is [one] of the [largest] [exporters] of coal [in] the world.",
+   "errors": [
+    {
+     "p": 2,
+     "w": "exporter",
+     "why": "<b>One of the</b> + jamak → <b>exporters</b>."
+    },
+    {
+     "p": 1,
+     "w": "most large",
+     "why": "<i>large</i> kata pendek → superlative <b>largest</b>. (2.10)"
+    },
+    {
+     "p": 3,
+     "w": "on",
+     "why": "Ungkapan yang benar: <b>in the world</b>."
+    }
+   ]
+  },
+  {
+   "id": "we-027",
+   "topic": "Gerund / infinitive",
+   "text": "The professor [asked] the students [to submit] their [assignments] [by] Friday.",
+   "errors": [
+    {
+     "p": 1,
+     "w": "submitting",
+     "why": "<b>ask + orang + to + V1</b> → asked the students <b>to submit</b>."
+    },
+    {
+     "p": 0,
+     "w": "asking",
+     "why": "Kalimat butuh kata kerja utama: The professor <b>asked</b>."
+    }
+   ]
+  },
+  {
+   "id": "we-028",
+   "topic": "Subject-verb agreement",
+   "text": "[Few] people [realize] how much water a single [cotton] shirt [requires].",
+   "errors": [
+    {
+     "p": 1,
+     "w": "realizes",
+     "why": "Subjek <i>people</i> jamak → <b>realize</b>. (2.2)"
+    },
+    {
+     "p": 3,
+     "w": "require",
+     "why": "Subjek klausa <i>a single cotton shirt</i> tunggal → <b>requires</b>. (2.2)"
+    }
+   ]
+  },
+  {
+   "id": "we-029",
+   "topic": "Pasif",
+   "text": "The [meeting] was [postponed] [because] the director [was] ill.",
+   "errors": [
+    {
+     "p": 1,
+     "w": "postpone",
+     "why": "Pasif: was + <b>V3</b> → was <b>postponed</b>."
+    },
+    {
+     "p": 2,
+     "w": "because of",
+     "why": "Setelahnya ada klausa (the director was ill) → <b>because</b>. (2.5)"
+    }
+   ]
+  },
+  {
+   "id": "we-030",
+   "topic": "Bentuk kata kerja",
+   "text": "She [has] [never] [been] to Raja Ampat [before].",
+   "errors": [
+    {
+     "p": 2,
+     "w": "be",
+     "why": "has + <b>V3</b> → has never <b>been</b>."
+    },
+    {
+     "p": 0,
+     "w": "have",
+     "why": "Subjek <i>She</i> tunggal → <b>has</b>."
+    }
+   ]
+  },
+  {
+   "id": "we-031",
+   "topic": "Bentuk kata",
+   "text": "The [annual] report [contains] [detailed] information [about] the company's finances.",
+   "errors": [
+    {
+     "p": 1,
+     "w": "contain",
+     "why": "Subjek <i>The annual report</i> tunggal → <b>contains</b>."
+    },
+    {
+     "p": 2,
+     "w": "detail",
+     "why": "Sebelum kata benda (information) perlu kata sifat: <b>detailed</b>."
+    },
+    {
+     "p": 0,
+     "w": "annually",
+     "why": "Sebelum kata benda (report) perlu kata sifat: <b>annual</b>."
+    }
+   ]
+  },
+  {
+   "id": "we-032",
+   "topic": "Penghubung",
+   "text": "[Although] he had [little] experience, he [was] [chosen] to lead the team.",
+   "errors": [
+    {
+     "p": 0,
+     "w": "Despite",
+     "why": "Setelahnya ada klausa (he had little experience) → <b>Although</b>. (2.5)"
+    },
+    {
+     "p": 1,
+     "w": "few",
+     "why": "<i>experience</i> (pengalaman) tak terhitung → <b>little</b>. (2.14)"
+    },
+    {
+     "p": 3,
+     "w": "choose",
+     "why": "Pasif: was + <b>V3</b> → was <b>chosen</b>."
+    }
+   ]
+  },
+  {
+   "id": "we-033",
+   "topic": "Subject-verb agreement",
+   "text": "Many [species] of coral [are] [threatened] by [rising] sea temperatures.",
+   "errors": [
+    {
+     "p": 1,
+     "w": "is",
+     "why": "<i>Many species</i> jamak → <b>are</b>. (2.2)"
+    },
+    {
+     "p": 2,
+     "w": "threatening",
+     "why": "Karang <i>terancam</i> (pasif, ada <i>by</i>) → <b>threatened</b>."
+    },
+    {
+     "p": 3,
+     "w": "rise",
+     "why": "Sebelum kata benda dipakai participle: <b>rising</b> sea temperatures."
+    }
+   ]
+  },
+  {
+   "id": "we-034",
+   "topic": "Compound adjective",
+   "text": "The [new] employees [were] [given] a [two-week] training program.",
+   "errors": [
+    {
+     "p": 3,
+     "w": "two-weeks",
+     "why": "Kata sifat majemuk sebelum kata benda tidak memakai -s: <b>two-week</b>."
+    },
+    {
+     "p": 2,
+     "w": "give",
+     "why": "Pasif: were + <b>V3</b> → were <b>given</b>."
+    }
+   ]
+  },
+  {
+   "id": "we-035",
+   "topic": "Inversi",
+   "text": "Seldom [have] investors [seen] such [rapid] growth [in] the region.",
+   "errors": [
+    {
+     "p": 1,
+     "w": "saw",
+     "why": "Inversi dengan <i>have</i> → have + <b>V3</b>: have <b>seen</b>. (2.12)"
+    },
+    {
+     "p": 2,
+     "w": "rapidly",
+     "why": "Sebelum kata benda (growth) perlu kata sifat: <b>rapid</b>."
+    }
+   ]
+  }
+ ],
+ "listening": [
+  {
+   "id": "li-001",
+   "dialog": [
+    {
+     "s": "W",
+     "t": "I can't believe how hard that statistics exam was."
+    },
+    {
+     "s": "M",
+     "t": "Tell me about it. I barely finished half."
+    }
+   ],
+   "question": "What does the man mean?",
+   "options": [
+    "He also found the exam very difficult.",
+    "He wants the woman to describe the exam.",
+    "He finished the exam early.",
+    "He didn't take the exam."
+   ],
+   "answer": 0,
+   "explain": "<b>Tell me about it</b> = sangat setuju; ia juga merasa ujiannya sulit."
+  },
+  {
+   "id": "li-002",
+   "dialog": [
+    {
+     "s": "M",
+     "t": "Are you going to the seminar on maritime law tonight?"
+    },
+    {
+     "s": "W",
+     "t": "I would if I didn't have to finish this report."
+    }
+   ],
+   "question": "What does the woman mean?",
+   "options": [
+    "She can't go to the seminar.",
+    "She will go after finishing the report.",
+    "She has already finished the report.",
+    "She doesn't like seminars."
+   ],
+   "answer": 0,
+   "explain": "Pengandaian tipe 2: faktanya ia <b>harus</b> menyelesaikan laporan, jadi tidak bisa datang."
+  },
+  {
+   "id": "li-003",
+   "dialog": [
+    {
+     "s": "W",
+     "t": "Should I call the client now or wait until tomorrow?"
+    },
+    {
+     "s": "M",
+     "t": "If I were you, I'd sleep on it."
+    }
+   ],
+   "question": "What does the man suggest?",
+   "options": [
+    "Think about it before deciding.",
+    "Call the client immediately.",
+    "Go to sleep early.",
+    "Ask someone else to call."
+   ],
+   "answer": 0,
+   "explain": "<b>Sleep on it</b> = pikirkan dulu sebelum memutuskan."
+  },
+  {
+   "id": "li-004",
+   "dialog": [
+    {
+     "s": "M",
+     "t": "The printer in our office is broken again."
+    },
+    {
+     "s": "W",
+     "t": "That's the last straw. I'm buying a new one."
+    }
+   ],
+   "question": "What does the woman mean?",
+   "options": [
+    "She has lost her patience with the printer.",
+    "She will repair the printer herself.",
+    "She has run out of paper.",
+    "She bought the printer last year."
+   ],
+   "answer": 0,
+   "explain": "<b>The last straw</b> = batas kesabaran sudah habis."
+  },
+  {
+   "id": "li-005",
+   "dialog": [
+    {
+     "s": "W",
+     "t": "Was the job interview difficult?"
+    },
+    {
+     "s": "M",
+     "t": "It was a piece of cake."
+    }
+   ],
+   "question": "What does the man mean?",
+   "options": [
+    "The interview was very easy.",
+    "He was given cake at the interview.",
+    "The interview was difficult.",
+    "He did not attend the interview."
+   ],
+   "answer": 0,
+   "explain": "<b>A piece of cake</b> = sangat mudah."
+  },
+  {
+   "id": "li-006",
+   "dialog": [
+    {
+     "s": "W",
+     "t": "It's pouring outside. Look at you, you're soaking wet!"
+    },
+    {
+     "s": "M",
+     "t": "I know. I should have brought my umbrella."
+    }
+   ],
+   "question": "What can be inferred about the man?",
+   "options": [
+    "He didn't bring his umbrella.",
+    "He lost his umbrella.",
+    "He doesn't need an umbrella.",
+    "He brought his umbrella."
+   ],
+   "answer": 0,
+   "explain": "<b>Should have brought</b> = seharusnya membawa, tetapi tidak membawa."
+  },
+  {
+   "id": "li-007",
+   "dialog": [
+    {
+     "s": "W",
+     "t": "I'm taking a short break. Would you like to join me for coffee?"
+    },
+    {
+     "s": "M",
+     "t": "Thanks, but can I take a rain check? I'm swamped right now."
+    }
+   ],
+   "question": "What does the man mean?",
+   "options": [
+    "He would like to go another time because he is very busy.",
+    "He wants to drink coffee in the rain.",
+    "He has already had coffee.",
+    "He thinks it will rain."
+   ],
+   "answer": 0,
+   "explain": "<b>Take a rain check</b> = menunda ke lain waktu; <b>swamped</b> = sangat sibuk."
+  },
+  {
+   "id": "li-008",
+   "dialog": [
+    {
+     "s": "M",
+     "t": "I think we should hire Rina for the legal position."
+    },
+    {
+     "s": "W",
+     "t": "I couldn't agree more."
+    }
+   ],
+   "question": "What does the woman mean?",
+   "options": [
+    "She strongly agrees with the man.",
+    "She disagrees with the man.",
+    "She wants to see more candidates.",
+    "She can't decide yet."
+   ],
+   "answer": 0,
+   "explain": "<b>I couldn't agree more</b> = sangat setuju."
+  },
+  {
+   "id": "li-009",
+   "dialog": [
+    {
+     "s": "W",
+     "t": "Have you finished reading the contract?"
+    },
+    {
+     "s": "M",
+     "t": "Not yet. I've only gone over the first two articles."
+    }
+   ],
+   "question": "What does the man mean?",
+   "options": [
+    "He has reviewed only part of the contract.",
+    "He has read the whole contract.",
+    "He skipped the first two articles.",
+    "He has not started reading."
+   ],
+   "answer": 0,
+   "explain": "<b>Go over</b> = memeriksa; baru dua pasal pertama, jadi baru sebagian."
+  },
+  {
+   "id": "li-010",
+   "dialog": [
+    {
+     "s": "M",
+     "t": "Do you know where the meeting room is?"
+    },
+    {
+     "s": "W",
+     "t": "Beats me. Why don't you ask the receptionist?"
+    }
+   ],
+   "question": "What does the woman suggest?",
+   "options": [
+    "The man should ask the receptionist.",
+    "The man should attend the meeting.",
+    "She will take the man to the room.",
+    "The meeting has been cancelled."
+   ],
+   "answer": 0,
+   "explain": "<b>Beats me</b> = saya tidak tahu; <b>Why don't you…</b> = saran."
+  },
+  {
+   "id": "li-011",
+   "dialog": [
+    {
+     "s": "W",
+     "t": "Would you mind if I opened the window?"
+    },
+    {
+     "s": "M",
+     "t": "Not at all. It's a bit stuffy in here."
+    }
+   ],
+   "question": "What does the man mean?",
+   "options": [
+    "He doesn't object to opening the window.",
+    "He minds very much.",
+    "He wants to close the window.",
+    "He thinks it is too cold."
+   ],
+   "answer": 0,
+   "explain": "Jawaban <b>Not at all</b> untuk 'Would you mind…?' berarti boleh / tidak keberatan."
+  },
+  {
+   "id": "li-012",
+   "dialog": [
+    {
+     "s": "M",
+     "t": "I heard the meeting was moved to Thursday."
+    },
+    {
+     "s": "W",
+     "t": "Not that I know of."
+    }
+   ],
+   "question": "What does the woman mean?",
+   "options": [
+    "She doesn't think the meeting was moved.",
+    "She knows the new date.",
+    "The meeting is on Thursday.",
+    "She will not attend the meeting."
+   ],
+   "answer": 0,
+   "explain": "<b>Not that I know of</b> = setahu saya tidak."
+  },
+  {
+   "id": "li-013",
+   "dialog": [
+    {
+     "s": "W",
+     "t": "Did you finish the report?"
+    },
+    {
+     "s": "M",
+     "t": "I would have, but my computer crashed."
+    }
+   ],
+   "question": "What does the man mean?",
+   "options": [
+    "He didn't finish the report.",
+    "He finished the report on time.",
+    "He fixed his computer.",
+    "He will buy a new computer."
+   ],
+   "answer": 0,
+   "explain": "<b>I would have, but…</b> = seharusnya sudah, tetapi tidak jadi karena komputernya rusak."
+  },
+  {
+   "id": "li-014",
+   "dialog": [
+    {
+     "s": "W",
+     "t": "Why aren't you drinking your coffee?"
+    },
+    {
+     "s": "M",
+     "t": "It's too hot to drink right now."
+    }
+   ],
+   "question": "What does the man mean?",
+   "options": [
+    "He can't drink the coffee yet.",
+    "He likes very hot coffee.",
+    "He has already drunk it.",
+    "He wants more coffee."
+   ],
+   "answer": 0,
+   "explain": "<b>too … to</b> = terlalu … sehingga tidak bisa."
+  },
+  {
+   "id": "li-015",
+   "dialog": [
+    {
+     "s": "W",
+     "t": "How was the new restaurant?"
+    },
+    {
+     "s": "M",
+     "t": "It couldn't have been better."
+    }
+   ],
+   "question": "What does the man mean?",
+   "options": [
+    "The restaurant was excellent.",
+    "The restaurant was terrible.",
+    "The restaurant could be improved.",
+    "He didn't go to the restaurant."
+   ],
+   "answer": 0,
+   "explain": "<b>Couldn't have been better</b> = sangat baik, tidak mungkin lebih baik lagi."
+  },
+  {
+   "id": "li-016",
+   "dialog": [
+    {
+     "s": "M",
+     "t": "Are you coming to the office party tonight?"
+    },
+    {
+     "s": "W",
+     "t": "I wouldn't miss it for the world."
+    }
+   ],
+   "question": "What does the woman mean?",
+   "options": [
+    "She will definitely attend.",
+    "She will miss the party.",
+    "She is travelling abroad.",
+    "She doesn't know about the party."
+   ],
+   "answer": 0,
+   "explain": "<b>I wouldn't miss it for the world</b> = pasti datang."
+  },
+  {
+   "id": "li-017",
+   "dialog": [
+    {
+     "s": "W",
+     "t": "Let's take a taxi to the airport."
+    },
+    {
+     "s": "M",
+     "t": "Why not take the train? It's much cheaper."
+    }
+   ],
+   "question": "What does the man suggest?",
+   "options": [
+    "Taking the train.",
+    "Taking a taxi.",
+    "Driving their own car.",
+    "Cancelling the trip."
+   ],
+   "answer": 0,
+   "explain": "<b>Why not …?</b> = saran: naik kereta."
+  },
+  {
+   "id": "li-018",
+   "dialog": [
+    {
+     "s": "M",
+     "t": "I can't find my keys anywhere."
+    },
+    {
+     "s": "W",
+     "t": "Have you checked your jacket pocket?"
+    }
+   ],
+   "question": "What does the woman suggest?",
+   "options": [
+    "Looking in his jacket pocket.",
+    "Buying new keys.",
+    "Asking a locksmith.",
+    "Waiting at home."
+   ],
+   "answer": 0,
+   "explain": "Pertanyaan <b>Have you checked…?</b> berfungsi sebagai saran."
+  },
+  {
+   "id": "li-019",
+   "dialog": [
+    {
+     "s": "W",
+     "t": "Professor Hadi's lecture was so long."
+    },
+    {
+     "s": "M",
+     "t": "You can say that again."
+    }
+   ],
+   "question": "What does the man mean?",
+   "options": [
+    "He agrees that the lecture was long.",
+    "He wants her to repeat what she said.",
+    "He didn't attend the lecture.",
+    "He thought the lecture was short."
+   ],
+   "answer": 0,
+   "explain": "<b>You can say that again</b> = sangat setuju."
+  },
+  {
+   "id": "li-020",
+   "dialog": [
+    {
+     "s": "M",
+     "t": "Did Rina pass the bar exam?"
+    },
+    {
+     "s": "W",
+     "t": "Not only did she pass, she got the highest score."
+    }
+   ],
+   "question": "What do we learn about Rina?",
+   "options": [
+    "She did extremely well.",
+    "She failed the exam.",
+    "She will retake the exam.",
+    "She got an average score."
+   ],
+   "answer": 0,
+   "explain": "Ia lulus <b>dan</b> mendapat nilai tertinggi."
+  },
+  {
+   "id": "li-021",
+   "dialog": [
+    {
+     "s": "W",
+     "t": "I'm thinking of quitting my job to start a business."
+    },
+    {
+     "s": "M",
+     "t": "I'd think twice if I were you."
+    }
+   ],
+   "question": "What does the man mean?",
+   "options": [
+    "She should reconsider her plan.",
+    "He wants to join her business.",
+    "He thinks it is a great idea.",
+    "She should quit immediately."
+   ],
+   "answer": 0,
+   "explain": "<b>Think twice</b> = pikirkan ulang dengan hati-hati."
+  },
+  {
+   "id": "li-022",
+   "dialog": [
+    {
+     "s": "M",
+     "t": "Is the library open on Sundays?"
+    },
+    {
+     "s": "W",
+     "t": "Only during the exam period."
+    }
+   ],
+   "question": "What does the woman mean?",
+   "options": [
+    "The library is usually closed on Sundays.",
+    "The library is always open on Sundays.",
+    "The library never opens.",
+    "Exams are held on Sundays."
+   ],
+   "answer": 0,
+   "explain": "<b>Only during the exam period</b> → di luar masa ujian, hari Minggu tutup."
+  },
+  {
+   "id": "li-023",
+   "dialog": [
+    {
+     "s": "W",
+     "t": "This printer is out of paper again."
+    },
+    {
+     "s": "M",
+     "t": "I'll take care of it."
+    }
+   ],
+   "question": "What will the man probably do?",
+   "options": [
+    "Put paper in the printer.",
+    "Buy a new printer.",
+    "Ask the woman to do it.",
+    "Repair the computer."
+   ],
+   "answer": 0,
+   "explain": "<b>I'll take care of it</b> = saya yang urus (mengisi kertas)."
+  },
+  {
+   "id": "li-024",
+   "dialog": [
+    {
+     "s": "M",
+     "t": "I didn't know you could speak Japanese!"
+    },
+    {
+     "s": "W",
+     "t": "Just enough to get by."
+    }
+   ],
+   "question": "What does the woman mean?",
+   "options": [
+    "Her Japanese is basic.",
+    "She speaks Japanese fluently.",
+    "She teaches Japanese.",
+    "She can't speak Japanese at all."
+   ],
+   "answer": 0,
+   "explain": "<b>Just enough to get by</b> = sekadar cukup untuk bertahan (dasar)."
+  },
+  {
+   "id": "li-025",
+   "dialog": [
+    {
+     "s": "W",
+     "t": "Should I bring anything to the dinner?"
+    },
+    {
+     "s": "M",
+     "t": "Just yourself."
+    }
+   ],
+   "question": "What does the man mean?",
+   "options": [
+    "She doesn't need to bring anything.",
+    "She should bring a friend.",
+    "She should cook something.",
+    "The dinner is cancelled."
+   ],
+   "answer": 0,
+   "explain": "<b>Just yourself</b> = cukup datang saja, tidak perlu membawa apa-apa."
+  },
+  {
+   "id": "li-026",
+   "dialog": [
+    {
+     "s": "M",
+     "t": "Have you met the new manager?"
+    },
+    {
+     "s": "W",
+     "t": "Not yet, but I've heard a lot about her."
+    }
+   ],
+   "question": "What does the woman mean?",
+   "options": [
+    "She hasn't met the manager.",
+    "She knows the manager very well.",
+    "She is the new manager.",
+    "She has heard nothing about the manager."
+   ],
+   "answer": 0,
+   "explain": "<b>Not yet</b> = belum bertemu, meski sudah banyak mendengar tentangnya."
+  },
+  {
+   "id": "li-027",
+   "dialog": [
+    {
+     "s": "W",
+     "t": "The traffic was terrible this morning."
+    },
+    {
+     "s": "M",
+     "t": "No wonder you were late."
+    }
+   ],
+   "question": "What does the man mean?",
+   "options": [
+    "He understands why she was late.",
+    "He is surprised that she was on time.",
+    "He was also late.",
+    "He wonders where she was."
+   ],
+   "answer": 0,
+   "explain": "<b>No wonder</b> = pantas saja."
+  },
+  {
+   "id": "li-028",
+   "dialog": [
+    {
+     "s": "M",
+     "t": "Could you lend me your notes from yesterday's class?"
+    },
+    {
+     "s": "W",
+     "t": "I'd be glad to, if I could find them."
+    }
+   ],
+   "question": "What does the woman imply?",
+   "options": [
+    "She can't find her notes.",
+    "She has already lent them out.",
+    "She didn't attend the class.",
+    "She doesn't want to lend them."
+   ],
+   "answer": 0,
+   "explain": "Pengandaian <b>if I could find them</b> → faktanya ia tidak menemukan catatannya."
+  },
+  {
+   "id": "li-029",
+   "dialog": [
+    {
+     "s": "W",
+     "t": "I'm going to the post office. Do you need anything?"
+    },
+    {
+     "s": "M",
+     "t": "Now that you mention it, could you get me some stamps?"
+    }
+   ],
+   "question": "What does the man want?",
+   "options": [
+    "Some stamps.",
+    "A ride to the post office.",
+    "To send a package himself.",
+    "Nothing at all."
+   ],
+   "answer": 0,
+   "explain": "Ia meminta dibelikan <b>stamps</b> (prangko)."
+  },
+  {
+   "id": "li-030",
+   "dialog": [
+    {
+     "s": "M",
+     "t": "The final exam is next Monday."
+    },
+    {
+     "s": "W",
+     "t": "Then I'd better start hitting the books."
+    }
+   ],
+   "question": "What will the woman probably do?",
+   "options": [
+    "Start studying hard.",
+    "Buy some new books.",
+    "Ask to postpone the exam.",
+    "Return books to the library."
+   ],
+   "answer": 0,
+   "explain": "<b>Hit the books</b> = belajar giat; <b>I'd better</b> = sebaiknya saya."
+  },
+  {
+   "id": "li-031",
+   "dialog": [
+    {
+     "s": "W",
+     "t": "Was the seminar worth attending?"
+    },
+    {
+     "s": "M",
+     "t": "It was a waste of time."
+    }
+   ],
+   "question": "What does the man mean?",
+   "options": [
+    "He didn't find the seminar useful.",
+    "He enjoyed the seminar.",
+    "He arrived late.",
+    "The seminar was too short."
+   ],
+   "answer": 0,
+   "explain": "<b>A waste of time</b> = buang-buang waktu, tidak berguna."
+  },
+  {
+   "id": "li-032",
+   "dialog": [
+    {
+     "s": "M",
+     "t": "I'm going to fill in for Budi at the meeting today."
+    },
+    {
+     "s": "W",
+     "t": "Oh, is he sick?"
+    }
+   ],
+   "question": "What will the man do?",
+   "options": [
+    "Replace Budi at the meeting.",
+    "Visit Budi at home.",
+    "Cancel the meeting.",
+    "Ask Budi to attend."
+   ],
+   "answer": 0,
+   "explain": "<b>Fill in for</b> = menggantikan sementara."
+  },
+  {
+   "id": "li-033",
+   "dialog": [
+    {
+     "s": "W",
+     "t": "You look exhausted."
+    },
+    {
+     "s": "M",
+     "t": "I burned the midnight oil finishing the proposal."
+    }
+   ],
+   "question": "What does the man mean?",
+   "options": [
+    "He stayed up late working.",
+    "There was a power cut.",
+    "He finished the proposal early.",
+    "He forgot about the proposal."
+   ],
+   "answer": 0,
+   "explain": "<b>Burn the midnight oil</b> = begadang bekerja/belajar."
+  },
+  {
+   "id": "li-034",
+   "dialog": [
+    {
+     "s": "M",
+     "t": "Do you want to go Dutch on lunch today?"
+    },
+    {
+     "s": "W",
+     "t": "Sure, that works for me."
+    }
+   ],
+   "question": "What will they probably do?",
+   "options": [
+    "Each pay for their own lunch.",
+    "Eat Dutch food.",
+    "Let the woman pay for both.",
+    "Skip lunch."
+   ],
+   "answer": 0,
+   "explain": "<b>Go Dutch</b> = bayar sendiri-sendiri."
+  },
+  {
+   "id": "li-035",
+   "dialog": [
+    {
+     "s": "W",
+     "t": "Did you get the job at the bank?"
+    },
+    {
+     "s": "M",
+     "t": "I'm still waiting to hear from them."
+    }
+   ],
+   "question": "What does the man mean?",
+   "options": [
+    "He doesn't know the result yet.",
+    "He got the job.",
+    "He was rejected.",
+    "He didn't apply."
+   ],
+   "answer": 0,
+   "explain": "Masih <b>menunggu kabar</b> → belum tahu hasilnya."
+  },
+  {
+   "id": "li-036",
+   "dialog": [
+    {
+     "s": "M",
+     "t": "Ms. Sari is always on time, isn't she?"
+    },
+    {
+     "s": "W",
+     "t": "Usually, but not today."
+    }
+   ],
+   "question": "What does the woman imply?",
+   "options": [
+    "Ms. Sari is late today.",
+    "Ms. Sari is never late.",
+    "Ms. Sari came early today.",
+    "Ms. Sari is absent every day."
+   ],
+   "answer": 0,
+   "explain": "<b>Not today</b> → hari ini ia terlambat."
+  },
+  {
+   "id": "li-037",
+   "dialog": [
+    {
+     "s": "W",
+     "t": "I can't believe the price of this laptop!"
+    },
+    {
+     "s": "M",
+     "t": "I know. It's a real bargain."
+    }
+   ],
+   "question": "What does the man think?",
+   "options": [
+    "The laptop is cheap for its value.",
+    "The laptop is too expensive.",
+    "The laptop is broken.",
+    "The woman shouldn't buy it."
+   ],
+   "answer": 0,
+   "explain": "<b>A real bargain</b> = sangat murah / harga yang menguntungkan."
+  },
+  {
+   "id": "li-038",
+   "dialog": [
+    {
+     "s": "M",
+     "t": "Should we start the meeting now?"
+    },
+    {
+     "s": "W",
+     "t": "Let's hold on a few minutes; the director is on her way."
+    }
+   ],
+   "question": "What does the woman suggest?",
+   "options": [
+    "Waiting a little longer.",
+    "Starting the meeting now.",
+    "Cancelling the meeting.",
+    "Calling the director."
+   ],
+   "answer": 0,
+   "explain": "<b>Hold on</b> = tunggu sebentar."
+  },
+  {
+   "id": "li-039",
+   "dialog": [
+    {
+     "s": "W",
+     "t": "How did the negotiations go?"
+    },
+    {
+     "s": "M",
+     "t": "We finally see eye to eye on the price."
+    }
+   ],
+   "question": "What does the man mean?",
+   "options": [
+    "They have agreed on the price.",
+    "They still disagree.",
+    "The price has gone up.",
+    "The negotiations were cancelled."
+   ],
+   "answer": 0,
+   "explain": "<b>See eye to eye</b> = sepakat."
+  },
+  {
+   "id": "li-040",
+   "dialog": [
+    {
+     "s": "M",
+     "t": "I'm going to ask the director for a raise."
+    },
+    {
+     "s": "W",
+     "t": "That's a long shot, given the budget cuts."
+    }
+   ],
+   "question": "What does the woman mean?",
+   "options": [
+    "He is unlikely to succeed.",
+    "It is a good time to ask.",
+    "He will certainly get a raise.",
+    "The director is away."
+   ],
+   "answer": 0,
+   "explain": "<b>A long shot</b> = peluangnya kecil."
+  }
+ ],
+ "reading": [
+  {
+   "id": "rd-001",
+   "title": "Mangrove Forests",
+   "paragraphs": [
+    "Mangrove forests grow along tropical and subtropical coastlines, occupying the narrow zone where land meets the sea. Few plants can survive in such conditions: the soil is waterlogged, low in oxygen, and flooded with salt water twice a day by the tides. Mangroves, however, have developed remarkable adaptations. Some species filter salt at their roots, while others excrete it through special glands in their leaves. Many also produce aerial roots that rise above the mud and allow the plant to absorb oxygen directly from the air.",
+    "These forests provide considerable benefits to coastal communities. Their dense network of roots traps sediment and reduces the force of waves, protecting shorelines from erosion and storm damage. The roots also serve as nurseries for fish, crabs, and shrimp, many of which are later caught by local fishermen. In addition, mangrove soils store large amounts of carbon, which makes them valuable in efforts to slow climate change.",
+    "Despite their value, mangroves have declined in many regions. They are often cleared to make way for shrimp ponds, ports, and housing. When a mangrove forest is removed, the carbon it has stored is gradually released, and the coastline becomes vulnerable to erosion. Indonesia, which has more mangroves than any other country, has therefore launched programs to restore damaged areas. Restoration is not simple, however; seedlings planted in the wrong location frequently die, so scientists now emphasize restoring the natural flow of water before planting begins."
+   ],
+   "questions": [
+    {
+     "id": "rd-001-q1",
+     "prompt": "What does the passage mainly discuss?",
+     "options": [
+      "The characteristics, value, and decline of mangrove forests",
+      "The process of planting mangrove seedlings",
+      "Shrimp farming in Indonesia",
+      "The causes of climate change"
+     ],
+     "answer": 0,
+     "explain": "Paragraf 1 = adaptasi, paragraf 2 = manfaat, paragraf 3 = penurunan dan restorasi. Opsi lain terlalu sempit."
+    },
+    {
+     "id": "rd-001-q2",
+     "prompt": "The word \"remarkable\" in paragraph 1 is closest in meaning to",
+     "options": [
+      "extraordinary",
+      "unclear",
+      "temporary",
+      "dangerous"
+     ],
+     "answer": 0,
+     "explain": "remarkable = <b>extraordinary</b> (luar biasa)."
+    },
+    {
+     "id": "rd-001-q3",
+     "prompt": "According to paragraph 1, how do some mangrove species deal with salt?",
+     "options": [
+      "They remove it through glands in their leaves.",
+      "They store it in their aerial roots.",
+      "They avoid areas flooded by tides.",
+      "They convert it into oxygen."
+     ],
+     "answer": 0,
+     "explain": "\"others excrete it through special glands in their leaves\"."
+    },
+    {
+     "id": "rd-001-q4",
+     "prompt": "The word \"Their\" in paragraph 2 refers to",
+     "options": [
+      "forests",
+      "coastal communities",
+      "fishermen",
+      "waves"
+     ],
+     "answer": 0,
+     "explain": "<i>Their</i> merujuk ke kata benda jamak yang memiliki akar: <b>these forests</b>."
+    },
+    {
+     "id": "rd-001-q5",
+     "prompt": "Which of the following is NOT mentioned as a benefit of mangroves?",
+     "options": [
+      "Supplying timber for housing",
+      "Protecting shorelines from erosion",
+      "Providing a nursery for young fish",
+      "Storing carbon"
+     ],
+     "answer": 0,
+     "explain": "<i>Housing</i> disebut sebagai penyebab hutan dibuka, bukan manfaat."
+    },
+    {
+     "id": "rd-001-q6",
+     "prompt": "It can be inferred from paragraph 3 that some earlier restoration efforts",
+     "options": [
+      "failed because seedlings were planted in unsuitable places",
+      "were completely successful",
+      "were stopped by the government",
+      "focused only on shrimp ponds"
+     ],
+     "answer": 0,
+     "explain": "\"seedlings planted in the wrong location frequently die\"; kata <i>now</i> menunjukkan cara lama berbeda."
+    },
+    {
+     "id": "rd-001-q7",
+     "prompt": "The word \"vulnerable\" in paragraph 3 is closest in meaning to",
+     "options": [
+      "exposed",
+      "resistant",
+      "stable",
+      "wealthy"
+     ],
+     "answer": 0,
+     "explain": "vulnerable = <b>exposed</b> (rentan)."
+    }
+   ]
+  },
+  {
+   "id": "rd-002",
+   "title": "Commercial Arbitration",
+   "paragraphs": [
+    "When two companies disagree about a contract, they do not always go to court. Many commercial contracts contain an arbitration clause, in which the parties agree in advance that any dispute will be decided by one or more private arbitrators rather than by a judge. The parties usually choose the arbitrators themselves, often selecting experts in the relevant industry, such as shipping or construction.",
+    "Businesses favor arbitration for several reasons. First, the proceedings are generally confidential, so sensitive commercial information is not exposed to the public. Second, arbitration can be faster than litigation, particularly when court systems are overloaded. Third, and perhaps most important for international trade, arbitral awards are relatively easy to enforce abroad. Under the New York Convention of 1958, which has been joined by more than 170 countries, courts in member states must generally recognize awards made in other member states.",
+    "Arbitration is not without drawbacks, however. Because the parties must pay the arbitrators and often the institution that administers the case, costs can be high. Moreover, the right to appeal an award is very limited; a party that believes the arbitrators made a mistake usually cannot ask a higher court to review the merits of the decision. For this reason, lawyers advise their clients to draft arbitration clauses carefully, specifying the place of arbitration, the governing rules, and the number of arbitrators."
+   ],
+   "questions": [
+    {
+     "id": "rd-002-q1",
+     "prompt": "What is the main purpose of the passage?",
+     "options": [
+      "To explain arbitration and its advantages and disadvantages",
+      "To criticize the court system",
+      "To describe the history of the New York Convention",
+      "To teach lawyers how to become arbitrators"
+     ],
+     "answer": 0,
+     "explain": "Teks menjelaskan arbitrase, kelebihan (paragraf 2), dan kekurangannya (paragraf 3)."
+    },
+    {
+     "id": "rd-002-q2",
+     "prompt": "The word \"favor\" in paragraph 2 is closest in meaning to",
+     "options": [
+      "prefer",
+      "reject",
+      "delay",
+      "question"
+     ],
+     "answer": 0,
+     "explain": "favor = <b>prefer</b>."
+    },
+    {
+     "id": "rd-002-q3",
+     "prompt": "According to the passage, who usually chooses the arbitrators?",
+     "options": [
+      "The parties to the dispute",
+      "A judge",
+      "The government",
+      "The member states"
+     ],
+     "answer": 0,
+     "explain": "\"The parties usually choose the arbitrators themselves\"."
+    },
+    {
+     "id": "rd-002-q4",
+     "prompt": "Which advantage does the author consider perhaps the most important for international trade?",
+     "options": [
+      "Ease of enforcing awards in other countries",
+      "Low cost",
+      "Confidentiality",
+      "The right to appeal"
+     ],
+     "answer": 0,
+     "explain": "\"perhaps most important for international trade, arbitral awards are relatively easy to enforce abroad\"."
+    },
+    {
+     "id": "rd-002-q5",
+     "prompt": "The word \"which\" in paragraph 2 refers to",
+     "options": [
+      "the New York Convention",
+      "arbitral awards",
+      "international trade",
+      "courts"
+     ],
+     "answer": 0,
+     "explain": "<i>which</i> tepat setelah \"the New York Convention of 1958\"."
+    },
+    {
+     "id": "rd-002-q6",
+     "prompt": "According to paragraph 3, why can arbitration be expensive?",
+     "options": [
+      "The parties must pay the arbitrators and often an administering institution.",
+      "Arbitrators are always judges.",
+      "Appeals are frequent.",
+      "The proceedings are public."
+     ],
+     "answer": 0,
+     "explain": "\"the parties must pay the arbitrators and often the institution that administers the case\"."
+    },
+    {
+     "id": "rd-002-q7",
+     "prompt": "It can be inferred from paragraph 3 that a poorly drafted arbitration clause",
+     "options": [
+      "may cause problems that are hard to correct later",
+      "is automatically void",
+      "makes arbitration cheaper",
+      "must be approved by a judge"
+     ],
+     "answer": 0,
+     "explain": "Banding sangat terbatas, sehingga kesalahan sulit diperbaiki kemudian."
+    },
+    {
+     "id": "rd-002-q8",
+     "prompt": "The paragraph following the passage most likely discusses",
+     "options": [
+      "examples of well-drafted arbitration clauses",
+      "the history of shipping",
+      "the salaries of judges",
+      "why litigation is always better"
+     ],
+     "answer": 0,
+     "explain": "Kalimat terakhir membahas isi klausul yang baik → paragraf berikutnya memberi contohnya."
+    }
+   ]
+  },
+  {
+   "id": "rd-003",
+   "title": "Coral Reefs",
+   "paragraphs": [
+    "Coral reefs cover less than one percent of the ocean floor, yet they support roughly a quarter of all marine species. A reef is built by tiny animals called coral polyps, which produce hard skeletons of calcium carbonate. Over thousands of years, these skeletons accumulate to form large structures.",
+    "Most reef-building corals depend on a partnership with microscopic algae that live inside their tissues. The algae use sunlight to produce food through photosynthesis and share much of it with the coral. In return, the coral provides the algae with shelter and nutrients. Because the algae need light, reef-building corals generally grow in clear, shallow water.",
+    "This partnership is sensitive to temperature. When the water becomes too warm for an extended period, corals expel the algae, losing both their main source of food and their color. This process, known as bleaching, does not kill the coral immediately, but if high temperatures continue, the coral may starve and die. Scientists are therefore studying which coral species tolerate heat better, hoping to use them to restore damaged reefs."
+   ],
+   "questions": [
+    {
+     "id": "rd-003-q1",
+     "prompt": "What does the passage mainly discuss?",
+     "options": [
+      "How coral reefs form, depend on algae, and are threatened by warming",
+      "Fishing methods near coral reefs",
+      "The industrial uses of calcium carbonate",
+      "The history of ocean exploration"
+     ],
+     "answer": 0,
+     "explain": "Paragraf 1 = pembentukan, paragraf 2 = kerja sama dengan alga, paragraf 3 = ancaman suhu."
+    },
+    {
+     "id": "rd-003-q2",
+     "prompt": "The word \"accumulate\" in paragraph 1 is closest in meaning to",
+     "options": [
+      "build up",
+      "dissolve",
+      "disappear",
+      "divide"
+     ],
+     "answer": 0,
+     "explain": "accumulate = <b>build up</b> (menumpuk)."
+    },
+    {
+     "id": "rd-003-q3",
+     "prompt": "According to paragraph 2, what do the algae give the coral?",
+     "options": [
+      "Food produced through photosynthesis",
+      "Shelter",
+      "Calcium carbonate skeletons",
+      "Protection from predators"
+     ],
+     "answer": 0,
+     "explain": "Alga membuat makanan lewat fotosintesis dan \"share much of it with the coral\". Shelter justru diberikan karang kepada alga."
+    },
+    {
+     "id": "rd-003-q4",
+     "prompt": "Why do reef-building corals generally grow in shallow water?",
+     "options": [
+      "Their algae need sunlight.",
+      "Shallow water is warmer.",
+      "There are fewer predators there.",
+      "Shallow water contains more calcium."
+     ],
+     "answer": 0,
+     "explain": "\"Because the algae need light, reef-building corals generally grow in clear, shallow water.\""
+    },
+    {
+     "id": "rd-003-q5",
+     "prompt": "The word \"it\" in paragraph 2 refers to",
+     "options": [
+      "food",
+      "sunlight",
+      "the coral",
+      "photosynthesis"
+     ],
+     "answer": 0,
+     "explain": "share much of <b>it</b> = sebagian besar <b>makanan</b> yang dihasilkan alga."
+    },
+    {
+     "id": "rd-003-q6",
+     "prompt": "Which of the following is true about bleaching?",
+     "options": [
+      "It does not immediately kill the coral.",
+      "It is caused by cold water.",
+      "It gives the coral more color.",
+      "It always kills the coral within a day."
+     ],
+     "answer": 0,
+     "explain": "\"does not kill the coral immediately\"."
+    },
+    {
+     "id": "rd-003-q7",
+     "prompt": "It can be inferred that scientists hope heat-tolerant corals",
+     "options": [
+      "may help reefs survive warmer conditions",
+      "will produce more algae",
+      "can grow in deep water",
+      "are no longer needed"
+     ],
+     "answer": 0,
+     "explain": "Mereka ingin memakai spesies tahan panas untuk memulihkan terumbu yang rusak."
+    }
+   ]
+  },
+  {
+   "id": "rd-004",
+   "title": "The First Paper Money",
+   "paragraphs": [
+    "Paper money first appeared in China. In the early eleventh century, merchants in the province of Sichuan faced a practical problem: the local currency consisted of iron coins, which were so heavy that carrying large sums was difficult. Merchants began depositing their coins with trusted shops and receiving paper receipts in return. These receipts could be traded, and they soon circulated as a form of money.",
+    "Recognizing the advantages of this system, the Song government took control of note issuance in the 1020s and began printing official notes. Paper money was light, easy to carry, and cheap to produce, which made it attractive to both traders and the state.",
+    "The new currency, however, carried a serious risk. Because printing notes cost little, governments were tempted to print more whenever they needed funds. When too many notes circulated, their value fell and prices rose sharply. Later dynasties experienced this problem repeatedly, and some eventually abandoned paper money for long periods. The lesson, that the value of money depends on limiting its supply, remains relevant today."
+   ],
+   "questions": [
+    {
+     "id": "rd-004-q1",
+     "prompt": "What is the passage mainly about?",
+     "options": [
+      "The origin of paper money in China and the risk of printing too much",
+      "The mining of iron in Sichuan",
+      "How Song merchants built their shops",
+      "Modern banking systems"
+     ],
+     "answer": 0,
+     "explain": "Teks membahas asal-usul uang kertas dan risiko pencetakan berlebihan."
+    },
+    {
+     "id": "rd-004-q2",
+     "prompt": "Why did merchants in Sichuan first use paper receipts?",
+     "options": [
+      "Iron coins were too heavy to carry in large amounts.",
+      "There was a shortage of iron.",
+      "The government ordered them to.",
+      "They had no shops to store coins."
+     ],
+     "answer": 0,
+     "explain": "\"iron coins, which were so heavy that carrying large sums was difficult\"."
+    },
+    {
+     "id": "rd-004-q3",
+     "prompt": "The word \"circulated\" in paragraph 1 is closest in meaning to",
+     "options": [
+      "passed from person to person",
+      "were destroyed",
+      "were hidden",
+      "were printed"
+     ],
+     "answer": 0,
+     "explain": "circulate = <b>beredar</b>, berpindah dari orang ke orang."
+    },
+    {
+     "id": "rd-004-q4",
+     "prompt": "The word \"they\" in paragraph 1 refers to",
+     "options": [
+      "receipts",
+      "merchants",
+      "shops",
+      "coins"
+     ],
+     "answer": 0,
+     "explain": "These <b>receipts</b> could be traded, and <b>they</b> soon circulated."
+    },
+    {
+     "id": "rd-004-q5",
+     "prompt": "Which of the following is NOT mentioned as an advantage of paper money?",
+     "options": [
+      "It was impossible to counterfeit.",
+      "It was light.",
+      "It was easy to carry.",
+      "It was cheap to produce."
+     ],
+     "answer": 0,
+     "explain": "Paragraf 2 hanya menyebut ringan, mudah dibawa, dan murah dibuat."
+    },
+    {
+     "id": "rd-004-q6",
+     "prompt": "It can be inferred from paragraph 3 that printing too many notes",
+     "options": [
+      "caused inflation",
+      "increased the value of money",
+      "was illegal",
+      "stopped all trade"
+     ],
+     "answer": 0,
+     "explain": "\"their value fell and prices rose sharply\" = inflasi."
+    },
+    {
+     "id": "rd-004-q7",
+     "prompt": "Why does the author mention that the lesson \"remains relevant today\"?",
+     "options": [
+      "To connect a historical lesson to the present",
+      "To criticize the Song government",
+      "To describe printing techniques",
+      "To introduce a new topic"
+     ],
+     "answer": 0,
+     "explain": "Kalimat terakhir menghubungkan pelajaran sejarah dengan masa kini."
+    }
+   ]
+  },
+  {
+   "id": "rd-005",
+   "title": "Sleep and Memory",
+   "paragraphs": [
+    "For a long time, sleep was viewed as a passive state in which the brain simply rested. Research over the past few decades has shown that this view is incomplete. During sleep, the brain remains highly active, and some of this activity appears to play an important role in memory.",
+    "One leading explanation is that sleep helps consolidate memories, that is, to strengthen and stabilize information learned during the day. In many experiments, people who slept after learning a list of words or a new skill performed better on later tests than people who stayed awake for the same amount of time. Researchers believe the brain replays recent experiences during sleep, transferring important information into long-term storage.",
+    "These findings have practical implications for students. Staying up all night before an exam may provide extra hours for study, but it can reduce the brain's ability to retain what was learned. A more effective strategy is to spread study sessions over several days and to get adequate sleep after each session."
+   ],
+   "questions": [
+    {
+     "id": "rd-005-q1",
+     "prompt": "What is the main topic of the passage?",
+     "options": [
+      "The role of sleep in memory",
+      "The causes of sleep disorders",
+      "How to design memory tests",
+      "Why students stay up late"
+     ],
+     "answer": 0,
+     "explain": "Seluruh teks membahas peran tidur bagi ingatan."
+    },
+    {
+     "id": "rd-005-q2",
+     "prompt": "The word \"passive\" in paragraph 1 is closest in meaning to",
+     "options": [
+      "inactive",
+      "dangerous",
+      "complex",
+      "noisy"
+     ],
+     "answer": 0,
+     "explain": "passive = <b>inactive</b> (tidak aktif)."
+    },
+    {
+     "id": "rd-005-q3",
+     "prompt": "The word \"consolidate\" in paragraph 2 is closest in meaning to",
+     "options": [
+      "strengthen",
+      "forget",
+      "divide",
+      "measure"
+     ],
+     "answer": 0,
+     "explain": "Teks sendiri menjelaskan: \"to strengthen and stabilize\"."
+    },
+    {
+     "id": "rd-005-q4",
+     "prompt": "According to paragraph 2, people who slept after learning",
+     "options": [
+      "performed better on later tests",
+      "forgot more information",
+      "needed more time to learn",
+      "learned only new skills"
+     ],
+     "answer": 0,
+     "explain": "\"performed better on later tests than people who stayed awake\"."
+    },
+    {
+     "id": "rd-005-q5",
+     "prompt": "The phrase \"this view\" in paragraph 1 refers to",
+     "options": [
+      "the idea that the brain simply rests during sleep",
+      "recent research findings",
+      "memory tests",
+      "the brain's activity during sleep"
+     ],
+     "answer": 0,
+     "explain": "\"this view\" = pandangan bahwa tidur adalah keadaan pasif saat otak hanya beristirahat."
+    },
+    {
+     "id": "rd-005-q6",
+     "prompt": "The author would most likely advise students to",
+     "options": [
+      "study over several days and sleep well",
+      "stay up all night before exams",
+      "avoid sleeping after studying",
+      "study only on the day of the exam"
+     ],
+     "answer": 0,
+     "explain": "\"spread study sessions over several days and get adequate sleep\"."
+    }
+   ]
+  },
+  {
+   "id": "rd-006",
+   "title": "Force Majeure Clauses",
+   "paragraphs": [
+    "Most commercial contracts include a force majeure clause. The term, borrowed from French, means \"superior force.\" Such a clause relieves a party from liability when an extraordinary event beyond its control prevents it from performing its obligations.",
+    "Typical force majeure events include natural disasters, wars, and government actions such as export bans. However, the protection is not automatic. In most legal systems, the affected party must show that the event was truly beyond its control, that it could not reasonably have been avoided, and that it directly prevented performance. A mere increase in costs, for example, is usually not enough.",
+    "Because courts tend to interpret these clauses narrowly, careful drafting is essential. Well-drafted clauses list the specific events covered, require the affected party to give prompt notice, and state what happens if the event continues for a long period, for instance, whether either party may terminate the contract."
+   ],
+   "questions": [
+    {
+     "id": "rd-006-q1",
+     "prompt": "What is the main purpose of the passage?",
+     "options": [
+      "To explain what force majeure clauses do and how they are applied",
+      "To list every natural disaster in history",
+      "To argue that contracts are unnecessary",
+      "To describe the French legal system"
+     ],
+     "answer": 0,
+     "explain": "Teks menjelaskan fungsi klausul force majeure, syaratnya, dan cara merancangnya."
+    },
+    {
+     "id": "rd-006-q2",
+     "prompt": "The word \"relieves\" in paragraph 1 is closest in meaning to",
+     "options": [
+      "frees",
+      "punishes",
+      "informs",
+      "employs"
+     ],
+     "answer": 0,
+     "explain": "relieve from liability = <b>membebaskan</b> dari tanggung jawab."
+    },
+    {
+     "id": "rd-006-q3",
+     "prompt": "Which of the following is NOT given as a typical force majeure event?",
+     "options": [
+      "A rise in costs",
+      "Natural disasters",
+      "Wars",
+      "Export bans"
+     ],
+     "answer": 0,
+     "explain": "Kenaikan biaya justru disebut <b>biasanya tidak cukup</b>."
+    },
+    {
+     "id": "rd-006-q4",
+     "prompt": "The word \"it\" in \"prevents it from performing\" (paragraph 1) refers to",
+     "options": [
+      "a party",
+      "the clause",
+      "the event",
+      "liability"
+     ],
+     "answer": 0,
+     "explain": "Peristiwa itu mencegah <b>pihak</b> (a party) melaksanakan kewajibannya."
+    },
+    {
+     "id": "rd-006-q5",
+     "prompt": "It can be inferred that a company whose costs rise sharply",
+     "options": [
+      "probably cannot rely on force majeure",
+      "can always terminate the contract",
+      "is automatically protected",
+      "must go to arbitration"
+     ],
+     "answer": 0,
+     "explain": "\"A mere increase in costs … is usually not enough.\""
+    },
+    {
+     "id": "rd-006-q6",
+     "prompt": "According to paragraph 3, a well-drafted clause should",
+     "options": [
+      "require the affected party to give prompt notice",
+      "prohibit termination in all cases",
+      "avoid listing specific events",
+      "be interpreted broadly by courts"
+     ],
+     "answer": 0,
+     "explain": "\"require the affected party to give prompt notice\"."
+    }
+   ]
+  }
+ ],
+ "vocab": [
+  [
+   "abandon",
+   "v",
+   "meninggalkan, menghentikan",
+   "desert, give up",
+   "STOP"
+  ],
+  [
+   "abundant",
+   "adj",
+   "berlimpah",
+   "plentiful, ample",
+   "MANY"
+  ],
+  [
+   "accelerate",
+   "v",
+   "mempercepat",
+   "speed up, hasten",
+   "SPEED"
+  ],
+  [
+   "accommodate",
+   "v",
+   "menampung; menyesuaikan",
+   "house, adapt",
+   "CHANGE"
+  ],
+  [
+   "accumulate",
+   "v",
+   "menumpuk, mengumpulkan",
+   "gather, amass",
+   "GATHER"
+  ],
+  [
+   "accurate",
+   "adj",
+   "tepat, akurat",
+   "precise, exact",
+   "EXACT"
+  ],
+  [
+   "acquire",
+   "v",
+   "memperoleh",
+   "obtain, gain",
+   "GET"
+  ],
+  [
+   "adequate",
+   "adj",
+   "memadai",
+   "sufficient, enough",
+   "ENOUGH"
+  ],
+  [
+   "adjacent",
+   "adj",
+   "bersebelahan",
+   "neighboring, next to",
+   "NEAR"
+  ],
+  [
+   "advocate",
+   "v",
+   "mendukung",
+   "support, champion",
+   "SUPPORT"
+  ],
+  [
+   "affluent",
+   "adj",
+   "makmur",
+   "wealthy, rich",
+   "RICH"
+  ],
+  [
+   "alter",
+   "v",
+   "mengubah",
+   "change, modify",
+   "CHANGE"
+  ],
+  [
+   "ambiguous",
+   "adj",
+   "bermakna ganda",
+   "unclear, vague",
+   "UNCLEAR"
+  ],
+  [
+   "anticipate",
+   "v",
+   "mengantisipasi, menduga akan terjadi",
+   "expect, foresee",
+   "EXPECT"
+  ],
+  [
+   "apparent",
+   "adj",
+   "jelas; tampaknya",
+   "obvious, evident",
+   "CLEAR"
+  ],
+  [
+   "approximately",
+   "adv",
+   "kira-kira",
+   "roughly, about",
+   "ESTIMATE"
+  ],
+  [
+   "arbitrary",
+   "adj",
+   "sewenang-wenang, acak",
+   "random, unreasonable",
+   "RANDOM"
+  ],
+  [
+   "assess",
+   "v",
+   "menilai",
+   "evaluate, appraise",
+   "JUDGE"
+  ],
+  [
+   "attain",
+   "v",
+   "mencapai",
+   "achieve, reach",
+   "GET"
+  ],
+  [
+   "authentic",
+   "adj",
+   "asli",
+   "genuine, real",
+   "REAL"
+  ],
+  [
+   "barren",
+   "adj",
+   "tandus",
+   "infertile, unproductive",
+   "FERTILE"
+  ],
+  [
+   "beneficial",
+   "adj",
+   "bermanfaat",
+   "advantageous, helpful",
+   "HELPFUL"
+  ],
+  [
+   "bias",
+   "n",
+   "keberpihakan, prasangka",
+   "prejudice, partiality",
+   "BIAS"
+  ],
+  [
+   "boost",
+   "v",
+   "meningkatkan",
+   "increase, raise",
+   "INCREASE|IMPROVE"
+  ],
+  [
+   "brief",
+   "adj",
+   "singkat",
+   "short, concise",
+   "BRIEF"
+  ],
+  [
+   "brittle",
+   "adj",
+   "rapuh",
+   "fragile, breakable",
+   "FRAGILE"
+  ],
+  [
+   "bulk",
+   "n",
+   "sebagian besar",
+   "majority, mass",
+   "MAJORITY|MAIN"
+  ],
+  [
+   "capable",
+   "adj",
+   "mampu",
+   "able, competent",
+   "ABLE"
+  ],
+  [
+   "cease",
+   "v",
+   "berhenti",
+   "stop, end",
+   "STOP"
+  ],
+  [
+   "coherent",
+   "adj",
+   "runtut, masuk akal",
+   "logical, consistent",
+   "LOGICAL|CONSISTENT"
+  ],
+  [
+   "coincide",
+   "v",
+   "terjadi bersamaan",
+   "concur, occur together",
+   "SIMULT|HAPPEN"
+  ],
+  [
+   "collapse",
+   "v",
+   "runtuh",
+   "fall down, break down",
+   "FALL"
+  ],
+  [
+   "commence",
+   "v",
+   "memulai",
+   "begin, start",
+   "BEGIN"
+  ],
+  [
+   "comprehensive",
+   "adj",
+   "menyeluruh",
+   "complete, thorough",
+   "COMPLETE"
+  ],
+  [
+   "comprise",
+   "v",
+   "terdiri dari",
+   "consist of, include",
+   "CONSIST"
+  ],
+  [
+   "conceal",
+   "v",
+   "menyembunyikan",
+   "hide, cover",
+   "HIDE"
+  ],
+  [
+   "concise",
+   "adj",
+   "ringkas",
+   "brief, succinct",
+   "BRIEF"
+  ],
+  [
+   "consequence",
+   "n",
+   "akibat",
+   "result, outcome",
+   "RESULT|EFFECT"
+  ],
+  [
+   "considerable",
+   "adj",
+   "cukup besar",
+   "significant, substantial",
+   "BIG|IMPORTANT"
+  ],
+  [
+   "constitute",
+   "v",
+   "membentuk, merupakan",
+   "make up, form",
+   "CONSIST"
+  ],
+  [
+   "contemporary",
+   "adj",
+   "masa kini; sezaman",
+   "modern, current",
+   "MODERN|NEW"
+  ],
+  [
+   "convey",
+   "v",
+   "menyampaikan",
+   "communicate, transmit",
+   "COMMUNICATE"
+  ],
+  [
+   "crucial",
+   "adj",
+   "sangat penting",
+   "vital, essential",
+   "IMPORTANT"
+  ],
+  [
+   "curb",
+   "v",
+   "mengekang",
+   "restrain, limit",
+   "RESTRAIN|OBSTRUCT"
+  ],
+  [
+   "decline",
+   "v",
+   "menurun; menolak",
+   "decrease, refuse",
+   "DECREASE"
+  ],
+  [
+   "deliberate",
+   "adj",
+   "disengaja",
+   "intentional, planned",
+   "INTENTIONAL"
+  ],
+  [
+   "demonstrate",
+   "v",
+   "menunjukkan",
+   "show, prove",
+   "SHOW"
+  ],
+  [
+   "deplete",
+   "v",
+   "menghabiskan",
+   "exhaust, use up",
+   "DECREASE"
+  ],
+  [
+   "derive",
+   "v",
+   "berasal dari; memperoleh",
+   "originate, obtain",
+   "GET|ORIGIN"
+  ],
+  [
+   "detect",
+   "v",
+   "mendeteksi",
+   "discover, notice",
+   "DISCOVER"
+  ],
+  [
+   "deteriorate",
+   "v",
+   "memburuk",
+   "worsen, decline",
+   "WORSE|DECREASE"
+  ],
+  [
+   "diminish",
+   "v",
+   "berkurang",
+   "decrease, lessen",
+   "DECREASE"
+  ],
+  [
+   "dispute",
+   "n",
+   "sengketa",
+   "disagreement, conflict",
+   "DISAGREE"
+  ],
+  [
+   "distinct",
+   "adj",
+   "berbeda jelas",
+   "different, separate",
+   "DIFFERENT|VARIED"
+  ],
+  [
+   "diverse",
+   "adj",
+   "beragam",
+   "varied, various",
+   "VARIED"
+  ],
+  [
+   "dominant",
+   "adj",
+   "dominan",
+   "prevailing, main",
+   "MAIN"
+  ],
+  [
+   "durable",
+   "adj",
+   "tahan lama",
+   "lasting, sturdy",
+   "LASTING|CONTINUE"
+  ],
+  [
+   "elaborate",
+   "adj",
+   "terperinci, rumit",
+   "detailed, complex",
+   "COMPLEX"
+  ],
+  [
+   "eliminate",
+   "v",
+   "menghapus",
+   "remove, get rid of",
+   "REMOVE"
+  ],
+  [
+   "emerge",
+   "v",
+   "muncul",
+   "appear, arise",
+   "ORIGIN|APPEAR"
+  ],
+  [
+   "enhance",
+   "v",
+   "meningkatkan mutu",
+   "improve, strengthen",
+   "IMPROVE|STRENGTHEN"
+  ],
+  [
+   "enormous",
+   "adj",
+   "sangat besar",
+   "huge, immense",
+   "BIG"
+  ],
+  [
+   "ensure",
+   "v",
+   "memastikan",
+   "guarantee, make sure",
+   "ENSURE"
+  ],
+  [
+   "essential",
+   "adj",
+   "sangat diperlukan",
+   "necessary, vital",
+   "IMPORTANT"
+  ],
+  [
+   "estimate",
+   "v",
+   "memperkirakan",
+   "approximate, assess",
+   "ESTIMATE|JUDGE"
+  ],
+  [
+   "evident",
+   "adj",
+   "nyata",
+   "clear, obvious",
+   "CLEAR"
+  ],
+  [
+   "exceed",
+   "v",
+   "melebihi",
+   "surpass, go beyond",
+   "EXCEED"
+  ],
+  [
+   "exhibit",
+   "v",
+   "memperlihatkan",
+   "display, show",
+   "SHOW"
+  ],
+  [
+   "expand",
+   "v",
+   "memperluas",
+   "enlarge, extend",
+   "INCREASE"
+  ],
+  [
+   "explicit",
+   "adj",
+   "gamblang, tegas",
+   "clear, direct",
+   "CLEAR"
+  ],
+  [
+   "feasible",
+   "adj",
+   "dapat dilaksanakan",
+   "possible, practicable",
+   "POSSIBLE"
+  ],
+  [
+   "fertile",
+   "adj",
+   "subur",
+   "productive, fruitful",
+   "FERTILE|PRODUCE"
+  ],
+  [
+   "flourish",
+   "v",
+   "berkembang pesat",
+   "thrive, prosper",
+   "PROSPER"
+  ],
+  [
+   "fluctuate",
+   "v",
+   "naik-turun",
+   "vary, change",
+   "CHANGE"
+  ],
+  [
+   "fragile",
+   "adj",
+   "mudah pecah",
+   "delicate, breakable",
+   "FRAGILE"
+  ],
+  [
+   "fundamental",
+   "adj",
+   "mendasar",
+   "basic, essential",
+   "IMPORTANT|BASIC"
+  ],
+  [
+   "generate",
+   "v",
+   "menghasilkan",
+   "produce, create",
+   "PRODUCE"
+  ],
+  [
+   "gradual",
+   "adj",
+   "bertahap",
+   "steady, slow",
+   "STEADY|SLOW"
+  ],
+  [
+   "guarantee",
+   "v",
+   "menjamin",
+   "ensure, assure",
+   "ENSURE"
+  ],
+  [
+   "halt",
+   "v",
+   "menghentikan",
+   "stop, cease",
+   "STOP"
+  ],
+  [
+   "hazardous",
+   "adj",
+   "berbahaya",
+   "dangerous, risky",
+   "DANGER"
+  ],
+  [
+   "hinder",
+   "v",
+   "menghambat",
+   "obstruct, impede",
+   "OBSTRUCT"
+  ],
+  [
+   "identical",
+   "adj",
+   "sama persis",
+   "same, alike",
+   "SAME"
+  ],
+  [
+   "immense",
+   "adj",
+   "sangat besar",
+   "huge, vast",
+   "BIG"
+  ],
+  [
+   "impact",
+   "n",
+   "dampak",
+   "effect, influence",
+   "EFFECT"
+  ],
+  [
+   "implement",
+   "v",
+   "melaksanakan",
+   "carry out, execute",
+   "EXECUTE"
+  ],
+  [
+   "imply",
+   "v",
+   "menyiratkan",
+   "suggest, hint",
+   "SUGGEST"
+  ],
+  [
+   "incentive",
+   "n",
+   "dorongan, insentif",
+   "motivation, inducement",
+   "MOTIVE"
+  ],
+  [
+   "inevitable",
+   "adj",
+   "tak terelakkan",
+   "unavoidable, certain",
+   "CERTAIN"
+  ],
+  [
+   "infer",
+   "v",
+   "menyimpulkan",
+   "conclude, deduce",
+   "CONCLUDE"
+  ],
+  [
+   "inhabit",
+   "v",
+   "mendiami",
+   "live in, occupy",
+   "LIVE"
+  ],
+  [
+   "initial",
+   "adj",
+   "awal",
+   "first, beginning",
+   "BEGIN"
+  ],
+  [
+   "innovative",
+   "adj",
+   "inovatif",
+   "new, original",
+   "NEW"
+  ],
+  [
+   "intense",
+   "adj",
+   "kuat, hebat",
+   "strong, extreme",
+   "STRONG"
+  ],
+  [
+   "interpret",
+   "v",
+   "menafsirkan",
+   "explain, construe",
+   "EXPLAIN"
+  ],
+  [
+   "legitimate",
+   "adj",
+   "sah",
+   "legal, valid",
+   "VALID"
+  ],
+  [
+   "likewise",
+   "adv",
+   "demikian juga",
+   "similarly, also",
+   "SAME"
+  ],
+  [
+   "maintain",
+   "v",
+   "mempertahankan",
+   "keep, preserve",
+   "KEEP"
+  ],
+  [
+   "massive",
+   "adj",
+   "sangat besar",
+   "huge, enormous",
+   "BIG"
+  ],
+  [
+   "modify",
+   "v",
+   "mengubah",
+   "alter, adjust",
+   "CHANGE"
+  ],
+  [
+   "moist",
+   "adj",
+   "lembap",
+   "damp, humid",
+   "WET"
+  ],
+  [
+   "negligible",
+   "adj",
+   "dapat diabaikan",
+   "insignificant, minor",
+   "MINOR"
+  ],
+  [
+   "notable",
+   "adj",
+   "patut dicatat",
+   "remarkable, significant",
+   "NOTABLE|IMPORTANT"
+  ],
+  [
+   "numerous",
+   "adj",
+   "banyak sekali",
+   "many, countless",
+   "MANY"
+  ],
+  [
+   "obtain",
+   "v",
+   "memperoleh",
+   "get, acquire",
+   "GET"
+  ],
+  [
+   "obvious",
+   "adj",
+   "jelas",
+   "clear, evident",
+   "CLEAR"
+  ],
+  [
+   "occur",
+   "v",
+   "terjadi",
+   "happen, take place",
+   "HAPPEN"
+  ],
+  [
+   "ongoing",
+   "adj",
+   "sedang berlangsung",
+   "continuing, current",
+   "CONTINUE|MODERN"
+  ],
+  [
+   "originate",
+   "v",
+   "berasal",
+   "arise, begin",
+   "ORIGIN|BEGIN"
+  ],
+  [
+   "outstanding",
+   "adj",
+   "luar biasa",
+   "excellent, exceptional",
+   "NOTABLE"
+  ],
+  [
+   "persist",
+   "v",
+   "terus berlangsung",
+   "continue, endure",
+   "CONTINUE"
+  ],
+  [
+   "phenomenon",
+   "n",
+   "gejala, fenomena",
+   "occurrence, event",
+   "EVENT|HAPPEN"
+  ],
+  [
+   "plausible",
+   "adj",
+   "masuk akal",
+   "believable, reasonable",
+   "LOGICAL"
+  ],
+  [
+   "precise",
+   "adj",
+   "tepat",
+   "exact, accurate",
+   "EXACT"
+  ],
+  [
+   "predominant",
+   "adj",
+   "paling menonjol",
+   "main, prevailing",
+   "MAIN"
+  ],
+  [
+   "preserve",
+   "v",
+   "melestarikan",
+   "protect, conserve",
+   "KEEP|PROTECT"
+  ],
+  [
+   "prevalent",
+   "adj",
+   "lazim, tersebar luas",
+   "widespread, common",
+   "COMMON|MAIN"
+  ],
+  [
+   "primary",
+   "adj",
+   "utama",
+   "main, chief",
+   "MAIN"
+  ],
+  [
+   "profound",
+   "adj",
+   "mendalam",
+   "deep, intense",
+   "STRONG|DEEP"
+  ],
+  [
+   "prohibit",
+   "v",
+   "melarang",
+   "forbid, ban",
+   "FORBID"
+  ],
+  [
+   "prominent",
+   "adj",
+   "terkemuka; menonjol",
+   "famous, noticeable",
+   "NOTABLE"
+  ],
+  [
+   "prosper",
+   "v",
+   "makmur, berhasil",
+   "thrive, flourish",
+   "PROSPER|RICH"
+  ],
+  [
+   "rapid",
+   "adj",
+   "cepat",
+   "fast, quick",
+   "SPEED"
+  ],
+  [
+   "recover",
+   "v",
+   "pulih",
+   "recuperate, regain",
+   "RECOVER"
+  ],
+  [
+   "reinforce",
+   "v",
+   "memperkuat",
+   "strengthen, support",
+   "STRENGTHEN|SUPPORT"
+  ],
+  [
+   "reluctant",
+   "adj",
+   "enggan",
+   "unwilling, hesitant",
+   "UNWILLING"
+  ],
+  [
+   "remarkable",
+   "adj",
+   "luar biasa",
+   "extraordinary, notable",
+   "NOTABLE"
+  ],
+  [
+   "require",
+   "v",
+   "membutuhkan, mewajibkan",
+   "need, demand",
+   "NEED"
+  ],
+  [
+   "reside",
+   "v",
+   "tinggal",
+   "live, dwell",
+   "LIVE"
+  ],
+  [
+   "resemble",
+   "v",
+   "mirip dengan",
+   "look like, be similar to",
+   "SAME"
+  ],
+  [
+   "retain",
+   "v",
+   "mempertahankan",
+   "keep, hold",
+   "KEEP"
+  ],
+  [
+   "reveal",
+   "v",
+   "mengungkapkan",
+   "disclose, show",
+   "SHOW"
+  ],
+  [
+   "rigid",
+   "adj",
+   "kaku",
+   "stiff, inflexible",
+   "RIGID"
+  ],
+  [
+   "scarce",
+   "adj",
+   "langka",
+   "rare, insufficient",
+   "RARE"
+  ],
+  [
+   "significant",
+   "adj",
+   "penting, berarti",
+   "important, considerable",
+   "IMPORTANT|BIG|NOTABLE"
+  ],
+  [
+   "simultaneous",
+   "adj",
+   "bersamaan",
+   "concurrent, at the same time",
+   "SIMULT"
+  ],
+  [
+   "sole",
+   "adj",
+   "satu-satunya",
+   "only, single",
+   "ONLY"
+  ],
+  [
+   "sophisticated",
+   "adj",
+   "canggih",
+   "advanced, complex",
+   "COMPLEX"
+  ],
+  [
+   "stable",
+   "adj",
+   "stabil",
+   "steady, constant",
+   "STEADY|CONSISTENT"
+  ],
+  [
+   "subsequent",
+   "adj",
+   "berikutnya",
+   "following, later",
+   "FOLLOWING|LATER"
+  ],
+  [
+   "substantial",
+   "adj",
+   "besar, berarti",
+   "considerable, large",
+   "BIG|IMPORTANT"
+  ],
+  [
+   "sufficient",
+   "adj",
+   "cukup",
+   "enough, adequate",
+   "ENOUGH"
+  ],
+  [
+   "superficial",
+   "adj",
+   "dangkal",
+   "shallow, surface",
+   "SHALLOW"
+  ],
+  [
+   "sustain",
+   "v",
+   "menopang, mempertahankan",
+   "maintain, support",
+   "KEEP|SUPPORT"
+  ],
+  [
+   "tedious",
+   "adj",
+   "membosankan",
+   "boring, monotonous",
+   "BORING"
+  ],
+  [
+   "temporary",
+   "adj",
+   "sementara",
+   "short-term, brief",
+   "TEMPORARY|BRIEF"
+  ],
+  [
+   "thrive",
+   "v",
+   "tumbuh subur",
+   "flourish, prosper",
+   "PROSPER"
+  ],
+  [
+   "trait",
+   "n",
+   "ciri, sifat",
+   "characteristic, feature",
+   "FEATURE"
+  ],
+  [
+   "trigger",
+   "v",
+   "memicu",
+   "cause, set off",
+   "CAUSE"
+  ],
+  [
+   "ultimately",
+   "adv",
+   "pada akhirnya",
+   "finally, eventually",
+   "FINAL|LATER"
+  ],
+  [
+   "undergo",
+   "v",
+   "mengalami",
+   "experience, go through",
+   "EXPERIENCE"
+  ],
+  [
+   "uniform",
+   "adj",
+   "seragam",
+   "consistent, even",
+   "CONSISTENT|STEADY|SAME"
+  ],
+  [
+   "vast",
+   "adj",
+   "sangat luas",
+   "huge, immense",
+   "BIG"
+  ],
+  [
+   "vigorous",
+   "adj",
+   "bertenaga, giat",
+   "energetic, strong",
+   "STRONG"
+  ],
+  [
+   "vital",
+   "adj",
+   "sangat penting",
+   "essential, crucial",
+   "IMPORTANT"
+  ],
+  [
+   "vulnerable",
+   "adj",
+   "rentan",
+   "exposed, weak",
+   "WEAK|DANGER"
+  ],
+  [
+   "widespread",
+   "adj",
+   "tersebar luas",
+   "common, prevalent",
+   "COMMON|MAIN"
+  ],
+  [
+   "yield",
+   "v",
+   "menghasilkan",
+   "produce, generate",
+   "PRODUCE"
+  ]
+ ],
+ "idioms": [
+  [
+   "a piece of cake",
+   "sangat mudah",
+   ""
+  ],
+  [
+   "a far cry from",
+   "sangat berbeda dari",
+   ""
+  ],
+  [
+   "a long shot",
+   "peluangnya kecil",
+   "UNLIKELY"
+  ],
+  [
+   "beats me",
+   "saya tidak tahu",
+   ""
+  ],
+  [
+   "break the ice",
+   "mencairkan suasana",
+   ""
+  ],
+  [
+   "burn the midnight oil",
+   "begadang belajar/bekerja",
+   "STUDY"
+  ],
+  [
+   "by the skin of one's teeth",
+   "nyaris gagal",
+   ""
+  ],
+  [
+   "call it a day",
+   "berhenti bekerja untuk hari ini",
+   ""
+  ],
+  [
+   "catch up on",
+   "mengejar ketertinggalan",
+   ""
+  ],
+  [
+   "come down with",
+   "terserang (penyakit)",
+   "SICK"
+  ],
+  [
+   "cut corners",
+   "mengerjakan asal-asalan untuk menghemat",
+   ""
+  ],
+  [
+   "drop someone a line",
+   "mengirim kabar",
+   ""
+  ],
+  [
+   "feel free",
+   "silakan saja",
+   "FREE"
+  ],
+  [
+   "figure out",
+   "memahami / menemukan jawabannya",
+   "UNDERSTAND"
+  ],
+  [
+   "fill in for",
+   "menggantikan sementara",
+   ""
+  ],
+  [
+   "get cold feet",
+   "mendadak ragu/takut",
+   "RECONSIDER"
+  ],
+  [
+   "get the hang of",
+   "mulai menguasai",
+   "UNDERSTAND"
+  ],
+  [
+   "give someone a hand",
+   "membantu",
+   ""
+  ],
+  [
+   "go Dutch",
+   "bayar sendiri-sendiri",
+   "PAY"
+  ],
+  [
+   "hit the books",
+   "belajar dengan giat",
+   "STUDY"
+  ],
+  [
+   "hold on",
+   "tunggu sebentar",
+   ""
+  ],
+  [
+   "I'm all ears",
+   "saya siap mendengarkan",
+   ""
+  ],
+  [
+   "in hot water",
+   "sedang dalam masalah",
+   ""
+  ],
+  [
+   "in no time",
+   "dalam waktu sangat singkat",
+   ""
+  ],
+  [
+   "keep an eye on",
+   "mengawasi",
+   ""
+  ],
+  [
+   "look into",
+   "menyelidiki",
+   ""
+  ],
+  [
+   "lose track of time",
+   "lupa waktu",
+   ""
+  ],
+  [
+   "make ends meet",
+   "mencukupkan penghasilan",
+   "ENOUGH"
+  ],
+  [
+   "miss the boat",
+   "kehilangan kesempatan",
+   ""
+  ],
+  [
+   "no wonder",
+   "pantas saja",
+   ""
+  ],
+  [
+   "not my cup of tea",
+   "bukan kesukaan saya",
+   ""
+  ],
+  [
+   "on second thought",
+   "setelah dipikir lagi",
+   "RECONSIDER"
+  ],
+  [
+   "on the house",
+   "gratis (ditanggung pemilik)",
+   "PAY"
+  ],
+  [
+   "on the same page",
+   "punya pemahaman yang sama",
+   "AGREE"
+  ],
+  [
+   "once in a blue moon",
+   "sangat jarang",
+   ""
+  ],
+  [
+   "out of the question",
+   "tidak mungkin",
+   "UNLIKELY"
+  ],
+  [
+   "pick up the tab",
+   "membayar tagihan",
+   "PAY"
+  ],
+  [
+   "run out of",
+   "kehabisan",
+   ""
+  ],
+  [
+   "see eye to eye",
+   "sepakat",
+   "AGREE"
+  ],
+  [
+   "sleep on it",
+   "memikirkan dulu sebelum memutuskan",
+   "RECONSIDER"
+  ],
+  [
+   "swamped",
+   "sangat sibuk",
+   ""
+  ],
+  [
+   "take a rain check",
+   "menunda ke lain waktu",
+   ""
+  ],
+  [
+   "the last straw",
+   "batas kesabaran",
+   ""
+  ],
+  [
+   "think twice",
+   "berpikir ulang",
+   "RECONSIDER"
+  ],
+  [
+   "turn in",
+   "menyerahkan (tugas); pergi tidur",
+   ""
+  ],
+  [
+   "under the weather",
+   "sedang kurang sehat",
+   "SICK"
+  ],
+  [
+   "up to you",
+   "terserah kamu",
+   "FREE"
+  ],
+  [
+   "tell me about it",
+   "saya sangat setuju (saya juga mengalaminya)",
+   "AGREE"
+  ],
+  [
+   "I couldn't agree more",
+   "sangat setuju",
+   "AGREE"
+  ],
+  [
+   "you can say that again",
+   "sangat setuju",
+   "AGREE"
+  ],
+  [
+   "not that I know of",
+   "setahu saya tidak",
+   ""
+  ],
+  [
+   "just enough to get by",
+   "sekadar cukup",
+   "ENOUGH"
+  ],
+  [
+   "a waste of time",
+   "buang-buang waktu",
+   ""
+  ],
+  [
+   "a real bargain",
+   "harga yang sangat murah/menguntungkan",
+   "PAY"
+  ]
+ ]
+}
