@@ -18,6 +18,7 @@ css/style.css         tampilan
 js/generators.js      generator soal otomatis
 js/app.js             logika latihan, timer, skor, riwayat (disimpan di browser)
 data/bank.json        bank soal
+data/extra/           soal tambahan mingguan
 _headers              aturan cache Cloudflare (bank soal tidak di-cache lama)
 ```
 
@@ -31,6 +32,16 @@ _headers              aturan cache Cloudflare (bank soal tidak di-cache lama)
 - `idioms`: `[ungkapan, arti, klaster]`
 
 Opsi pertama selalu jawaban benar; aplikasi mengacak urutannya. Setelah menambah soal, ubah `meta.updated`.
+
+## Soal tambahan mingguan
+
+Soal baru ditambahkan sebagai file terpisah di `data/extra/` (misalnya `data/extra/2026-12-07.json`) dengan format yang sama seperti `bank.json` (boleh hanya sebagian bagian), lalu nama filenya dicatat di `data/extra/index.json`:
+
+```json
+{ "files": ["2026-12-07.json"] }
+```
+
+Aplikasi menggabungkan semua file itu dengan bank soal utama saat halaman dibuka; soal dengan id yang sudah ada diabaikan.
 
 ## Menjalankan di komputer
 

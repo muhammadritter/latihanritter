@@ -624,6 +624,28 @@
     });
   }
 
+  /* Soal tambahan mingguan: data/extra/index.json berisi { "files": ["2026-12-07.json", …] } */
+  async function mergeExtras() {
+    try {
+      const r = await fetch('data/extra/index.json', { cache: 'no-cache' });
+      if (!r.ok) return;
+      const idx = await r.json();
+      const files = Array.isArray(idx.files) ? idx.files : [];
+      const parts = await Promise.all(files.map((f) =>
+        fetch('data/extra/' + f, { cache: 'no-cache' }).then((x) => (x.ok ? x.json() : null)).catch(() => null)));
+      const keyOf = (x) => (Array.isArray(x) ? x[0] : x.id);
+      parts.forEach((p) => {
+        if (!p) return;
+        ['structure', 'written', 'listening', 'reading', 'vocab', 'idioms'].forEach((k) => {
+          if (!Array.isArray(p[k])) return;
+          const have = new Set(bank[k].map(keyOf));
+          bank[k] = bank[k].concat(p[k].filter((x) => !have.has(keyOf(x))));
+        });
+        if (p.meta && p.meta.updated && p.meta.updated > bank.meta.updated) bank.meta.updated = p.meta.updated;
+      });
+    } catch (e) { /* tanpa soal tambahan */ }
+  }
+
   async function init() {
     bind();
     TTS.load();
@@ -631,6 +653,7 @@
       const res = await fetch('data/bank.json', { cache: 'no-cache' });
       if (!res.ok) throw new Error('HTTP ' + res.status);
       bank = await res.json();
+      await mergeExtras();
     } catch (e) {
       $('bankInfo').textContent = 'Bank soal gagal dimuat. Periksa koneksi lalu muat ulang halaman.';
       $('modes').innerHTML = '';
